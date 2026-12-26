@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《醫書春風消息》（杏隱居士，天保六年序，千葉大學附屬圖書館亥鼻分館，國書 300055446） / Isho Shunpū shōsoku — Medical Ethics and Infant Care in Edo Japan (Preface Dated 1835)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055446-shunpu-shosoku/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「医書／春風消息」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055446">81512</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨。逐欄本以〔 〕標小字，以｜隔左右小行。閱讀本只收有轉錄欄的影幅，略去純假名旁訓，保留正文假名、重文、合文與原有句讀。 ab represents one vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>醫書春風消息</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/2"/>
+<ab xml:id="c003L01" type="label" n="L01">杏隠居士春風消息序</ab>
+<ab xml:id="c003L02" type="column" n="L02">杏隱者何隠于醫之謂也春風者</ab>
+<ab xml:id="c003L03" type="column" n="L03">何蓋取諸成養之義也消息者何</ab>
+<ab xml:id="c003L04" type="column" n="L04">居士與其弟子<unclear>問</unclear>酬應之<unclear>辭</unclear>也往</ab>
+<ab xml:id="c003L05" type="column" n="L05">復已久積而集偏<hi rend="small">ニ</hi><unclear>中</unclear>率明為醫</ab>
+<ab xml:id="c003L06" type="column" n="L06">者宜以天地生之心為心不可專為己</ab>
+<ab xml:id="c003L07" type="column" n="L07">計利為人<unclear>必</unclear>如春風之徒溺飢<unclear>攜</unclear>之</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01"><unclear>重</unclear>以人敗之勞之誨之可使<unclear>隆</unclear>其全<unclear>生</unclear></ab>
+<ab xml:id="c004R02" type="column" n="R02">以終其天年之義反復詳悉</ab>
+<ab xml:id="c004R03" type="column" n="R03"><unclear>諄諄</unclear>吾邑長老生長子<unclear>寔</unclear>以其</ab>
+<ab xml:id="c004R04" type="column" n="R04">多益於人也請捐資刻之抑亦</ab>
+<ab xml:id="c004R05" type="column" n="R05">可謂用心之仁矣勸勉數四居士</ab>
+<ab xml:id="c004R06" type="column" n="R06">遂不獲辭因囑居士徵序于余<hi rend="small">ニ</hi></ab>
+<ab xml:id="c004R07" type="column" n="R07">曰<unclear>善</unclear>哉此所謂不<unclear>謀</unclear>而與<unclear>吾</unclear>同心者也</ab>
+<ab xml:id="c004L01" type="column" n="L01">昔嘗有持神農孔子仲景合圖</ab>
+<ab xml:id="c004L02" type="column" n="L02">乞賛于余者曰是吾友人在京師</ab>
+<ab xml:id="c004L03" type="column" n="L03">某甲所寄貽不知畫者為誰請子</ab>
+<ab xml:id="c004L04" type="column" n="L04">題一言余曰妄矣夫仲景雖賢安</ab>
+<ab xml:id="c004L05" type="column" n="L05">得與聖人并列也既而徐思之曰神</ab>
+<ab xml:id="c004L06" type="column" n="L06">農開醫道之原而張子特深于醫</ab>
+<ab xml:id="c004L07" type="column" n="L07">者也宜皆為醫家所宗焉乃夫子</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">則何為亦預此列乎考而釋然以</ab>
+<ab xml:id="c005R02" type="column" n="R02">悟曰噫甚遠矣造斯圖者其知道</ab>
+<ab xml:id="c005R03" type="column" n="R03">乎極有六焉疾一惡一皆人死之所</ab>
+<ab xml:id="c005R04" type="column" n="R04">伏聖人者愛焉均為之防去<unclear>然後</unclear></ab>
+<ab xml:id="c005R05" type="column" n="R05">疾去矣惡化矣是以使人壽富康</ab>
+<ab xml:id="c005R06" type="column" n="R06">寧好德而克終其命也是斯</ab>
+<ab xml:id="c005R07" type="column" n="R07">圖之所以<unclear>不遺</unclear>乎夫子<unclear>萬世</unclear>豈嘗醫</ab>
+<ab xml:id="c005L01" type="column" n="L01">家之所宜獨宗哉凡人之皆所<unclear>不</unclear>以</ab>
+<ab xml:id="c005L02" type="column" n="L02">無者也遂為賛焉曰神農虞氏嘗</ab>
+<ab xml:id="c005L03" type="column" n="L03">藥發藥代天其生人夫子張</ab>
+<ab xml:id="c005L04" type="column" n="L04">子著書後世為則亦神農之功</ab>
+<ab xml:id="c005L05" type="column" n="L05">也雖然疾去矣而惡弗除是更其</ab>
+<ab xml:id="c005L06" type="column" n="L06">生之未是悖也嗚呼夫惡也者乃疾</ab>
+<ab xml:id="c005L07" type="column" n="L07">之大者此斯圖之所以必屈夫子於諸</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">曰人而無禮不死何俟哉蕃更之用心</ab>
+<ab xml:id="c006R02" type="column" n="R02">其至于此矣令於居士<unclear>豈為</unclear>之言居士</ab>
+<ab xml:id="c006R03" type="column" n="R03">族關名政方字子常稱立介杏隠</ab>
+<ab xml:id="c006R04" type="column" n="R04">其號於余為表兄弟天保六年</ab>
+<ab xml:id="c006R05" type="column" n="R05">乙未暢月葵園老人小寺<unclear>庸</unclear>之叙</ab>
+<ab xml:id="c006R06" type="column" n="R06">男完之書</ab>
+<ab xml:id="c006L01" type="label" n="L01">春風消息</ab>
+<ab xml:id="c006L02" type="label" n="L02">杏隱居士</ab>
+<ab xml:id="c006L03" type="column" n="L03">一　近來小兒吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi>の病殊多く候ふより得<hi rend="small">とく</hi>効<hi rend="small">かう</hi>の方<hi rend="small">はう</hi>も</ab>
+<ab xml:id="c006L04" type="column" n="L04">まこと<unclear>ふ</unclear>と御尋ね恐入赤面仕るに候誠に此症<hi rend="small">しやう</hi>を</ab>
+<ab xml:id="c006L05" type="column" n="L05">小兒の大患<hi rend="small">くわん</hi>にて治<hi rend="small">ぢ</hi>療<hi rend="small">れう</hi>の一大<hi rend="small">いちだい</hi>難<hi rend="small">なん</hi>事に候僥<hi rend="small">げう</hi>幸<hi rend="small">かう</hi>と得<hi rend="small">え</hi></ab>
+<ab xml:id="c006L06" type="column" n="L06">たる小兒もまことに候へども先は不<hi rend="small">ふ</hi>治<hi rend="small">ぢ</hi>の症<hi rend="small">しやう</hi>と思はれ候</ab>
+<ab xml:id="c006L07" type="column" n="L07">勿論吾<hi rend="small">わが</hi>術<hi rend="small">じゆつ</hi>の拙<hi rend="small">つたな</hi>き故ならむと種々<hi rend="small">しゆ〴〵</hi>心得にと苦め</ab>
+<ab xml:id="c006L08" type="column" n="L08">候へどもいまだ發<hi rend="small">はつ</hi>見<hi rend="small">けん</hi>も得ず後は何<hi rend="small">よ</hi>分<hi rend="small">うぶん</hi>能<hi rend="small">よく</hi>考<hi rend="small">かんが</hi>へ候に</ab>
+<ab xml:id="c006L09" type="column" n="L09">是ハ小兒初<hi rend="small">しよ</hi>生<hi rend="small">せい</hi>の時よりして父母に能く諭<hi rend="small">さと</hi>し聞て吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi></ab>
+<ab xml:id="c006L10" type="column" n="L10">なからぬやうに治<hi rend="small">ぢ</hi>養<hi rend="small">やう</hi>いたさせ候を上策<hi rend="small">さく</hi>と存<hi rend="small">ぞん</hi>じ候</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">夫<hi rend="small">それ</hi>故<hi rend="small">ゆゑ</hi>近來ハ人々に其治<hi rend="small">ぢ</hi>養<hi rend="small">やう</hi>の法<hi rend="small">はう</hi>を懇<hi rend="small">ねんごろ</hi>に諭<hi rend="small">さと</hi>し申候</ab>
+<ab xml:id="c007R02" type="column" n="R02">先その大概<hi rend="small">がい</hi>を又此<hi rend="small">この</hi>小兒治<hi rend="small">ぢ</hi>養<hi rend="small">やう</hi>の法<hi rend="small">はう</hi>を諭<hi rend="small">さと</hi>し候醫道<hi rend="small">だう</hi>の</ab>
+<ab xml:id="c007R03" type="column" n="R03">大意<hi rend="small">い</hi>を試<hi rend="small">こゝろみ</hi>に申進じ候抑も醫<hi rend="small">い</hi>道<hi rend="small">だう</hi>と申すものハ</ab>
+<ab xml:id="c007R04" type="column" n="R04">天地神<hi rend="small">しん</hi>造<hi rend="small">ざう</hi>の化<hi rend="small">くわ</hi>功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>け候ものにて先此意<hi rend="small">い</hi>を會<hi rend="small">ゑ</hi>得<hi rend="small">とく</hi></ab>
+<ab xml:id="c007R05" type="column" n="R05">いたさず候ては濟<hi rend="small">すま</hi>ぬ事に候天地開<hi rend="small">かい</hi>闢<hi rend="small">びやく</hi>の始<hi rend="small">はじめ</hi>に天<hi rend="small">あめの</hi>御<hi rend="small">み</hi>中<hi rend="small">なか</hi></ab>
+<ab xml:id="c007R06" type="column" n="R06">主<hi rend="small">ぬしの</hi>神　高<hi rend="small">たか</hi>皇<hi rend="small">み</hi>產<hi rend="small">むす</hi>靈<hi rend="small">びの</hi>神　神<hi rend="small">かむ</hi>皇<hi rend="small">み</hi>產<hi rend="small">むす</hi>靈<hi rend="small">びの</hi>神と申す三神お</ab>
+<ab xml:id="c007R07" type="column" n="R07">はしまして天地の間<hi rend="small">あひだ</hi>に有<hi rend="small">あり</hi>とあらゆる物悉<hi rend="small">ことごと</hi>く此三</ab>
+<ab xml:id="c007R08" type="column" n="R08">神の御<hi rend="small">ご</hi>むすびにて出來<hi rend="small">いでき</hi>申候古歌にも</ab>
+<ab xml:id="c007R09" type="column" n="R09">君なくは結<hi rend="small">むす</hi>びの神ぞ恨<hi rend="small">うら</hi>めしきつれなき人を何<hi rend="small">なに</hi>造<hi rend="small">つく</hi>りけむ</ab>
+<ab xml:id="c007R10" type="column" n="R10">とよみし候て末<hi rend="small">まつ</hi>世<hi rend="small">せ</hi>の今に至<hi rend="small">いた</hi>るまで天地の間の萬物此</ab>
+<ab xml:id="c007L01" type="column" n="L01">御<hi rend="small">み</hi>むすびにあらざれ物なし伊<hi rend="small">い</hi>奘<hi rend="small">ざ</hi>諾<hi rend="small">なぎ</hi>伊<hi rend="small">い</hi>奘<hi rend="small">ざ</hi>冉<hi rend="small">なみの</hi>二<hi rend="small">ふた</hi>柱<hi rend="small">はしら</hi>の</ab>
+<ab xml:id="c007L02" type="column" n="L02">御<hi rend="small">おん</hi>二神<hi rend="small">にしん</hi>も此御<hi rend="small">み</hi>むすびにて出現<hi rend="small">しゆつげん</hi>まし〳〵此國<hi rend="small">こく</hi>土<hi rend="small">ど</hi>を御造<hi rend="small">つく</hi>り</ab>
+<ab xml:id="c007L03" type="column" n="L03">なされ候其後大<hi rend="small">おほ</hi>己<hi rend="small">な</hi>貴<hi rend="small">むち</hi>少<hi rend="small">すくな</hi>彦<hi rend="small">ひこ</hi>名<hi rend="small">な</hi>の二神御<hi rend="small">み</hi>心を戮<hi rend="small">あは</hi>せた</ab>
+<ab xml:id="c007L04" type="column" n="L04">まひ伊<hi rend="small">い</hi>奘<hi rend="small">ざ</hi>諾<hi rend="small">なぎ</hi>伊<hi rend="small">い</hi>奘<hi rend="small">ざ</hi>冉<hi rend="small">なみ</hi>二<hi rend="small">に</hi>尊<hi rend="small">そん</hi>の御績<hi rend="small">いさをし</hi>を御續<hi rend="small">つぎ</hi>なされ天下を</ab>
+<ab xml:id="c007L05" type="column" n="L05">御<hi rend="small">ご</hi>經<hi rend="small">けい</hi>營<hi rend="small">えい</hi>あらせられ且<hi rend="small">かつ</hi>人民の病<hi rend="small">びやう</hi>患<hi rend="small">くわん</hi>を救<hi rend="small">すく</hi>ひ給はむため</ab>
+<ab xml:id="c007L06" type="column" n="L06">に藥<hi rend="small">くすりの</hi>法<hi rend="small">ほう</hi>を定め給ひ禽<hi rend="small">きん</hi>獸<hi rend="small">じう</hi>虫<hi rend="small">ちう</hi>魚<hi rend="small">ぎよ</hi>の災<hi rend="small">わざはひ</hi>を攘<hi rend="small">まじ</hi>厭<hi rend="small">なひ</hi>止<hi rend="small">やむ</hi>る法を</ab>
+<ab xml:id="c007L07" type="column" n="L07">さへ傳へ給ひ候されば唐<hi rend="small">とう</hi>の名<hi rend="small">めい</hi>醫<hi rend="small">い</hi>の言<hi rend="small">こと</hi>にも大<hi rend="small">たい</hi>に貴<hi rend="small">たつと</hi>む</ab>
+<ab xml:id="c007L08" type="column" n="L08">神<hi rend="small">しん</hi>德<hi rend="small">とく</hi>を受<hi rend="small">うけ</hi>持<hi rend="small">もち</hi>て少<hi rend="small">すくな</hi>彦<hi rend="small">ひこ</hi>名<hi rend="small">な</hi>の神<hi rend="small">かみ</hi>功<hi rend="small">こう</hi>により病を治<hi rend="small">をさ</hi>むるよし</ab>
+<ab xml:id="c007L09" type="column" n="L09">申候元<hi rend="small">ぐわん</hi>來<hi rend="small">らい</hi>醫<hi rend="small">い</hi>を以<hi rend="small">もつ</hi>て糊<hi rend="small">こ</hi>口<hi rend="small">こう</hi>の業<hi rend="small">げう</hi>と致し候ものにて無</ab>
+<ab xml:id="c007L10" type="column" n="L10">之候夫故に古への藥<hi rend="small">やく</hi>方<hi rend="small">ほう</hi>を傳へたる人ハ武<hi rend="small">たけ</hi>内<hi rend="small">うちの</hi>宿<hi rend="small">すく</hi>祢<hi rend="small">ね</hi></ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">和<hi rend="small">わ</hi>氣<hi rend="small">けの</hi>清<hi rend="small">きよ</hi>麻<hi rend="small">ま</hi>呂<hi rend="small">ろ</hi>などゝ申候大人にて御座候へども今世に</ab>
+<ab xml:id="c008R02" type="column" n="R02">なり候ては皆家<hi rend="small">か</hi>業<hi rend="small">げう</hi>となり候へば致方も無之候へ共</ab>
+<ab xml:id="c008R03" type="column" n="R03">醫<hi rend="small">い</hi>者<hi rend="small">しや</hi>と相成候者<hi rend="small">もの</hi>ハ萬民の病<hi rend="small">びやう</hi>患<hi rend="small">くわん</hi>を救<hi rend="small">すく</hi>ひ天地生<hi rend="small">せい</hi>生<hi rend="small">〳〵</hi>の</ab>
+<ab xml:id="c008R04" type="column" n="R04">神<hi rend="small">しん</hi>功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>け候心<hi rend="small">こゝろ</hi>得<hi rend="small">え</hi>にて貧<hi rend="small">ひん</hi>賤<hi rend="small">せん</hi>をいやしめず富<hi rend="small">ふう</hi>貴<hi rend="small">き</hi></ab>
+<ab xml:id="c008R05" type="column" n="R05">におもねらず只病を治<hi rend="small">ぢ</hi>するを我<hi rend="small">わが</hi>業<hi rend="small">げう</hi>と思ひ富貴と</ab>
+<ab xml:id="c008R06" type="column" n="R06">貧<hi rend="small">ひん</hi>賤<hi rend="small">せん</hi>とに我心を動<hi rend="small">うごか</hi>さぬやうにするが肝要に候もし</ab>
+<ab xml:id="c008R07" type="column" n="R07">鄙<hi rend="small">ひ</hi>吝<hi rend="small">りん</hi>の心を生<hi rend="small">しやう</hi>じ候へば富貴の家<hi rend="small">いへ</hi>に至<hi rend="small">いた</hi>る時其<hi rend="small">それ</hi>に信<hi rend="small">しん</hi>ぜ</ab>
+<ab xml:id="c008R08" type="column" n="R08">られざらむことを恐<hi rend="small">おそ</hi>れて一向<hi rend="small">ひたすら</hi>に媚<hi rend="small">こび</hi>諂<hi rend="small">へつら</hi>ひのみしてそれ</ab>
+<ab xml:id="c008R09" type="column" n="R09">奴<hi rend="small">ぬ</hi>僕<hi rend="small">ぼく</hi>のごとくに卑<hi rend="small">すい</hi>屈<hi rend="small">きう</hi>いたし候もの俗<hi rend="small">まゝ</hi>これあり候さやうに</ab>
+<ab xml:id="c008R10" type="column" n="R10"><unclear>心氣</unclear><hi rend="small">こゝろいき</hi>拙<hi rend="small">つたな</hi>く成候へば我<hi rend="small">わが</hi>得<hi rend="small">え</hi>られし術<hi rend="small">じゆつ</hi>もいと鈍<hi rend="small">にぶ</hi>る</ab>
+<ab xml:id="c008L01" type="column" n="L01">御そこの<unclear>御</unclear>時にては必ず迷<hi rend="small">まよ</hi>途<hi rend="small">ひ</hi>を致<hi rend="small">いた</hi>り候ものに候<unclear>およそ</unclear></ab>
+<ab xml:id="c008L02" type="column" n="L02">富<hi rend="small">ふう</hi>貴<hi rend="small">き</hi>の人ハ此諂<hi rend="small">へつらひ</hi>諛を受<hi rend="small">うけ</hi>慣<hi rend="small">なれ</hi>なされ候もの故に媚<hi rend="small">こび</hi>諂<hi rend="small">へつら</hi>はぬ</ab>
+<ab xml:id="c008L03" type="column" n="L03">醫<hi rend="small">い</hi>者<hi rend="small">しや</hi>をば嫌<hi rend="small">きら</hi>ひ候へども其<hi rend="small">それ</hi>ハ其人の<unclear>癖</unclear><hi rend="small">くせ</hi>にて吾<hi rend="small">わが</hi>拙<hi rend="small">つたな</hi>き</ab>
+<ab xml:id="c008L04" type="column" n="L04">にはあらず唯<hi rend="small">たゞ</hi>忠<hi rend="small">ちう</hi>誠<hi rend="small">せい</hi>を失<hi rend="small">うしな</hi>はず候へハ我<hi rend="small">わが</hi>術<hi rend="small">じゆつ</hi>ハおのづから</ab>
+<ab xml:id="c008L05" type="column" n="L05"><unclear>奇</unclear><hi rend="small">き</hi>效あるものに候然れども今の世中大ぶんは媚<hi rend="small">こび</hi>諂<hi rend="small">へつらひ</hi>を</ab>
+<ab xml:id="c008L06" type="column" n="L06">用ふれハ醫<hi rend="small">い</hi>業<hi rend="small">げう</hi>も繁<hi rend="small">はん</hi>昌に成申候さて閑<hi rend="small">ひま</hi>暇<hi rend="small">〳〵</hi>になれば稽<hi rend="small">けい</hi>古</ab>
+<ab xml:id="c008L07" type="column" n="L07">の長<hi rend="small">ちやう</hi>志<hi rend="small">し</hi>心<hi rend="small">しん</hi>おこり候ものなり是故にいと御<unclear>暇</unclear><hi rend="small">ひま</hi>には讀<hi rend="small">どく</hi>書<hi rend="small">しよ</hi>を</ab>
+<ab xml:id="c008L08" type="column" n="L08">いたし候が肝<hi rend="small">よう</hi>候<hi rend="small">〳〵</hi>古<hi rend="small">こ</hi>人<hi rend="small">しん</hi>の書<hi rend="small">しよ</hi>を讀<hi rend="small">よむ</hi>古人と交<hi rend="small">なり</hi>接<hi rend="small">せつ</hi>いたし居<hi rend="small">ゐ</hi>候</ab>
+<ab xml:id="c008L09" type="column" n="L09">へば鄙<hi rend="small">ひ</hi>吝<hi rend="small">りん</hi>の心は萌<hi rend="small">きざ</hi>さぬ物に候然るに醫<hi rend="small">がく</hi>醫<hi rend="small">い</hi>ハ忙<hi rend="small">いそ</hi>がしから</ab>
+<ab xml:id="c008L10" type="column" n="L10">ぬといふことを申者もあれども候是は不<hi rend="small">ふ</hi>學<hi rend="small">がく</hi>の醫者の己<hi rend="small">おのれ</hi>が</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">短<hi rend="small">たん</hi>を隱<hi rend="small">かく</hi>さむために申出<hi rend="small">いだ</hi>せし事にて言<hi rend="small">いふ</hi>に足<hi rend="small">たら</hi>ざることに候</ab>
+<ab xml:id="c009R02" type="column" n="R02">然しながら醫<hi rend="small">い</hi>術<hi rend="small">じゆつ</hi>ハ別<hi rend="small">べつ</hi>才<hi rend="small">さい</hi>にて學<hi rend="small">がく</hi>問<hi rend="small">もん</hi>の厚<hi rend="small">かう</hi>薄<hi rend="small">はく</hi>によらぬ事</ab>
+<ab xml:id="c009R03" type="column" n="R03">もまゝに候へども無<hi rend="small">む</hi>用<hi rend="small">よう</hi>ハ有<hi rend="small">いう</hi>用<hi rend="small">よう</hi>の地<hi rend="small">ち</hi>なりと古<hi rend="small">こ</hi>人<hi rend="small">じん</hi>も申<unclear>如く</unclear></ab>
+<ab xml:id="c009R04" type="column" n="R04">人の歩<hi rend="small">あゆ</hi>みも一尺<hi rend="small">しやく</hi>ばかりの處にて濟<hi rend="small">すみ</hi>候へども左右<unclear>狹</unclear><hi rend="small">せば</hi>く候へ</ab>
+<ab xml:id="c009R05" type="column" n="R05">ば危<hi rend="small">あやう</hi>く<unclear>餘</unclear><hi rend="small">いうよ</hi>の地<hi rend="small">ち</hi>あれば心<hi rend="small">こゝろ</hi>安<hi rend="small">やす</hi>く通<hi rend="small">つう</hi>行<hi rend="small">かう</hi>も出<hi rend="small">で</hi>來<hi rend="small">き</hi>人<hi rend="small">じん</hi>馬<hi rend="small">ば</hi>に</ab>
+<ab xml:id="c009R06" type="column" n="R06">行<hi rend="small">ゆき</hi>逢<hi rend="small">あひ</hi>ひ候時も互<hi rend="small">たがひ</hi>によけ安<hi rend="small">やす</hi>きが如<hi rend="small">ごと</hi>く學<hi rend="small">がく</hi>業<hi rend="small">げう</hi>廣<hi rend="small">ひろ</hi>く候へば先</ab>
+<ab xml:id="c009R07" type="column" n="R07">き〴〵の手<hi rend="small">すくな</hi>き事に候然れども不<hi rend="small">ふ</hi>學<hi rend="small">がく</hi>にて醫<hi rend="small">い</hi>術<hi rend="small">じゆつ</hi>に長<hi rend="small">ちやう</hi>じ</ab>
+<ab xml:id="c009R08" type="column" n="R08">候人も稀<hi rend="small">まれ</hi>にあるものに候是は所謂<hi rend="small">いはゆる</hi>別<hi rend="small">べつ</hi>才<hi rend="small">さい</hi>にて候かやう</ab>
+<ab xml:id="c009R09" type="column" n="R09">の人に手<hi rend="small">て</hi>厚<hi rend="small">あつ</hi>く學<hi rend="small">がく</hi>問<hi rend="small">もん</hi>をいたさせ候はゞ實<hi rend="small">まこと</hi>に虎<hi rend="small">とら</hi>に翼<hi rend="small">つばさ</hi>をそへ</ab>
+<ab xml:id="c009R10" type="column" n="R10">たる如くに候そも又學<hi rend="small">がく</hi>業<hi rend="small">げう</hi>廣<hi rend="small">ひろ</hi>く候へども醫<hi rend="small">い</hi>術<hi rend="small">じゆつ</hi>一向<hi rend="small">いつかう</hi>に拙<hi rend="small">つたな</hi>き</ab>
+<ab xml:id="c009L01" type="column" n="L01">人あり是ハ素<hi rend="small">もと</hi>より醫<hi rend="small">い</hi>才<hi rend="small">さい</hi>のなきにて此人もし學問<hi rend="small">がくもん</hi>いたさず</ab>
+<ab xml:id="c009L02" type="column" n="L02">候はゞいよ〳〵拙<hi rend="small">せつ</hi>醫<hi rend="small">い</hi>にて<unclear>出</unclear>申候まじく<unclear>凡</unclear>儒<hi rend="small">じゆ</hi>者<hi rend="small">しや</hi>の不<hi rend="small">ふ</hi>行<hi rend="small">ぎやう</hi>跡<hi rend="small">せき</hi></ab>
+<ab xml:id="c009L03" type="column" n="L03">なるも尋<hi rend="small">よのつね</hi>常の人の不<hi rend="small">ふ</hi>行<hi rend="small">ぎやう</hi>跡<hi rend="small">せき</hi>ほどには無く出<hi rend="small">しゆつ</hi>家<hi rend="small">け</hi>の不<hi rend="small">ふ</hi>如<hi rend="small">によ</hi>法<hi rend="small">ほふ</hi></ab>
+<ab xml:id="c009L04" type="column" n="L04">も俗<hi rend="small">ぞく</hi>人<hi rend="small">じん</hi>の不<hi rend="small">ふ</hi>如<hi rend="small">によ</hi>法<hi rend="small">ほふ</hi>ほどには能<hi rend="small">ある</hi>ざるが如<hi rend="small">ごと</hi>くにて拙<hi rend="small">せつ</hi>醫<hi rend="small">い</hi>の學<hi rend="small">がく</hi>あるは</ab>
+<ab xml:id="c009L05" type="column" n="L05">拙<hi rend="small">せつ</hi>醫<hi rend="small">い</hi>の不<hi rend="small">ふ</hi>學<hi rend="small">がく</hi>なれには大に勝<hi rend="small">まさ</hi>る申置く候兎角<hi rend="small">とにかく</hi>のごとく</ab>
+<ab xml:id="c009L06" type="column" n="L06">御<hi rend="small">ご</hi>會<hi rend="small">え</hi>得<hi rend="small">とく</hi>ありて閑<hi rend="small">ひま</hi>暇には偏<hi rend="small">へん</hi>々<hi rend="small">〳〵</hi>に讀<hi rend="small">どく</hi>書<hi rend="small">しよ</hi>消しての<unclear>妄</unclear><hi rend="small">まう</hi>想<hi rend="small">さう</hi>心の</ab>
+<ab xml:id="c009L07" type="column" n="L07">起<hi rend="small">おこ</hi>らぬやうに用心し神<hi rend="small">しん</hi>妙<hi rend="small">めう</hi>造化<hi rend="small">ざうくわ</hi>の功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>け候<unclear>御</unclear><hi rend="small">りやう</hi>事に候</ab>
+<ab xml:id="c009L08" type="column" n="L08">或<hi rend="small">ある</hi>人拙<hi rend="small">せつ</hi>老<hi rend="small">らう</hi>が説<hi rend="small">せつ</hi>を難<hi rend="small">なん</hi>じて造<hi rend="small">ざう</hi>化<hi rend="small">くわ</hi>の功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>くるハ王<hi rend="small">わう</hi>公<hi rend="small">こう</hi>大<hi rend="small">たい</hi>人<hi rend="small">じん</hi>の任<hi rend="small">にん</hi></ab>
+<ab xml:id="c009L09" type="column" n="L09">なり何<hi rend="small">なん</hi>ぞ賤<hi rend="small">いや</hi>しき醫<hi rend="small">い</hi>人<hi rend="small">しや</hi>の關<hi rend="small">あづか</hi>る所ならむと云<hi rend="small">いふ</hi>然<hi rend="small">しかれ</hi>ども造化<hi rend="small">ざうくわ</hi>の</ab>
+<ab xml:id="c009L10" type="column" n="L10">功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>くるは王<hi rend="small">わう</hi>公<hi rend="small">こう</hi>大人<hi rend="small">じん</hi>の任<hi rend="small">にん</hi>勿<hi rend="small">もち</hi>論<hi rend="small">ろん</hi>なり然れども醫<hi rend="small">い</hi>者<hi rend="small">しや</hi>も又</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">其一助<hi rend="small">いちじよ</hi>にて天下萬民<hi rend="small">ばんみん</hi>の疾苦<hi rend="small">やまひ</hi>を救<hi rend="small">すく</hi>はむが爲<hi rend="small">ため</hi>に神<hi rend="small">かみ</hi>代の始<hi rend="small">はじめ</hi></ab>
+<ab xml:id="c010R02" type="column" n="R02">より傳へし藥<hi rend="small">やく</hi>方<hi rend="small">ほう</hi>に因<hi rend="small">より</hi>て生々<hi rend="small">せい〳〵</hi>の化功<hi rend="small">くわこう</hi>を助くるものなり何<hi rend="small">なん</hi>ぞ</ab>
+<ab xml:id="c010R03" type="column" n="R03">是に變<hi rend="small">かは</hi>る處といはむ又醫<hi rend="small">い</hi>ハ賤<hi rend="small">せん</hi>業<hi rend="small">げう</hi>なりといふは王公<hi rend="small">わうこう</hi>大人<hi rend="small">たいじん</hi>の</ab>
+<ab xml:id="c010R04" type="column" n="R04">事<hi rend="small">わざ</hi>業と引充<hi rend="small">ひきあて</hi>て卑<hi rend="small">いや</hi>しといふにあら何を以<hi rend="small">たとへ</hi>て其人ハ卑<hi rend="small">ひ</hi>賤<hi rend="small">せん</hi></ab>
+<ab xml:id="c010R05" type="column" n="R05">に生<hi rend="small">うま</hi>れしも時あれば王公<hi rend="small">わうこう</hi>大人に交<hi rend="small">まじ</hi>はれされど是をも業<hi rend="small">ぎやう</hi></ab>
+<ab xml:id="c010R06" type="column" n="R06">とせず非<hi rend="small">ひ</hi>人<hi rend="small">にん</hi>乞食<hi rend="small">こつじき</hi>に交<hi rend="small">まじ</hi>まきども亦<hi rend="small">また</hi>恥<hi rend="small">はぢ</hi>ともせざるハ醫<hi rend="small">い</hi>者<hi rend="small">しや</hi>なり</ab>
+<ab xml:id="c010R07" type="column" n="R07">是故<hi rend="small">このゆゑ</hi>に今の　御<hi rend="small">み</hi>代<hi rend="small">よ</hi>には醫者<hi rend="small">しや</hi>をば制<hi rend="small">せい</hi>外<hi rend="small">ぐわい</hi>に置<hi rend="small">おき</hi>て給へり</ab>
+<ab xml:id="c010R08" type="column" n="R08">いとも有難き御事といふべしされば唐山<hi rend="small">もろこし</hi>にてハ司命<hi rend="small">しめいの</hi>官<hi rend="small">くわん</hi>と</ab>
+<ab xml:id="c010R09" type="column" n="R09">申候とやらも神明造<hi rend="small">ざう</hi>化<hi rend="small">くわ</hi>の功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>くるは小<hi rend="small">せう</hi>兒<hi rend="small">に</hi>の治<hi rend="small">ぢ</hi>養<hi rend="small">やう</hi>を得<hi rend="small">え</hi></ab>
+<ab xml:id="c010R10" type="column" n="R10">て是を生<hi rend="small">せい</hi>長<hi rend="small">ちやう</hi>せしむるを第<hi rend="small">だい</hi>一<hi rend="small">いち</hi>義<hi rend="small">ぎ</hi>といたすべく候さる故に</ab>
+<ab xml:id="c010L01" type="column" n="L01">菅原<hi rend="small">すがはらの</hi><unclear>岑嗣</unclear>の金<hi rend="small">きん</hi>蘭<hi rend="small">らん</hi>方<hi rend="small">ほう</hi>にも小兒の治<hi rend="small">ち</hi>方<hi rend="small">ほう</hi>を最初<hi rend="small">さいしよ</hi>に出<hi rend="small">いだ</hi>され候</ab>
+<ab xml:id="c010L02" type="column" n="L02">なり</ab>
+<ab xml:id="c010L03" type="column" n="L03">一　小兒初<hi rend="small">しよ</hi>生<hi rend="small">せい</hi>腹<hi rend="small">ふく</hi>中<hi rend="small">ちう</hi>の沈<hi rend="small">たま</hi>滓<hi rend="small">り</hi>を下<hi rend="small">くだ</hi>し候事七日十日乃<hi rend="small">ない</hi>至<hi rend="small">し</hi>廿日</ab>
+<ab xml:id="c010L04" type="column" n="L04">三十日も胎<hi rend="small">たい</hi>毒<hi rend="small">どく</hi>の盡<hi rend="small">つき</hi>るを限<hi rend="small">かぎ</hi>りにいたすべく候藥<hi rend="small">やく</hi>方<hi rend="small">ほう</hi>は其</ab>
+<ab xml:id="c010L05" type="column" n="L05">小兒の強<hi rend="small">がう</hi>弱<hi rend="small">じやく</hi>と毒<hi rend="small">どく</hi>の淺<hi rend="small">せん</hi>深<hi rend="small">しん</hi>とに隨<hi rend="small">したが</hi>ひ申候乳<hi rend="small">ちゝ</hi>汁を與<hi rend="small">あた</hi>へ候</ab>
+<ab xml:id="c010L06" type="column" n="L06">事ハ遲<hi rend="small">おそ</hi>きに過<hi rend="small">すぎ</hi>たるは無之候先大抵<hi rend="small">てい</hi>四五日<hi rend="small">ごにち</hi>の後<hi rend="small">のち</hi>宜<hi rend="small">よろし</hi>い</ab>
+<ab xml:id="c010L07" type="column" n="L07">はやく乳汁<hi rend="small">ちゝ</hi>を與<hi rend="small">あた</hi>へ候へば胎<hi rend="small">たい</hi>糞<hi rend="small">ふん</hi>出<hi rend="small">で</hi>ぬやうに成胎毒<hi rend="small">たいどく</hi>殘<hi rend="small">のこ</hi>り</ab>
+<ab xml:id="c010L08" type="column" n="L08">て後の害<hi rend="small">がい</hi>と成<hi rend="small">なり</hi>申候此日數<hi rend="small">につすう</hi>も小兒の強<hi rend="small">きやう</hi>弱<hi rend="small">じやく</hi>に隨<hi rend="small">したが</hi>ひ申候</ab>
+<ab xml:id="c010L09" type="column" n="L09">一　小兒の乳<hi rend="small">にう</hi>養<hi rend="small">やう</hi>ハ乳<hi rend="small">う</hi>母<hi rend="small">ば</hi>にて養<hi rend="small">やう</hi>育<hi rend="small">いく</hi>いたし候を上<hi rend="small">じやう</hi>策<hi rend="small">さく</hi>といた</ab>
+<ab xml:id="c010L10" type="column" n="L10">し候但し是ハ市<hi rend="small">し</hi>中<hi rend="small">ちう</hi>中<hi rend="small">ちう</hi>分<hi rend="small">ぶん</hi>以上の家<hi rend="small">いへ</hi>の子に候在<hi rend="small">ざい</hi>郷<hi rend="small">がう</hi>の</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">農<hi rend="small">のう</hi>家<hi rend="small">か</hi>にては吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi>の患<hi rend="small">うれひ</hi>ハ無之候然れども農<hi rend="small">のう</hi>家<hi rend="small">か</hi>ハ市<hi rend="small">し</hi>中<hi rend="small">ちう</hi></ab>
+<ab xml:id="c011R02" type="column" n="R02">と等<hi rend="small">ひと</hi>しく候事もあらざれば市中の人ハ身<hi rend="small">しん</hi>體<hi rend="small">たい</hi>を勞<hi rend="small">らう</hi></ab>
+<ab xml:id="c011R03" type="column" n="R03">動<hi rend="small">どう</hi>すること少<hi rend="small">すくな</hi>く候故母<hi rend="small">はゝ</hi>の乳汁<hi rend="small">ちゝ</hi>十分と熟<hi rend="small">じゆく</hi>化<hi rend="small">くわ</hi>せざる上</ab>
+<ab xml:id="c011R04" type="column" n="R04">かぶのうち乳<hi rend="small">にう</hi>養<hi rend="small">やう</hi>する時ハ日<hi rend="small">ひる</hi>夜<hi rend="small">や</hi>膝<hi rend="small">ひざ</hi>の上を放<hi rend="small">はな</hi>さずみし〳〵</ab>
+<ab xml:id="c011R05" type="column" n="R05">啼<hi rend="small">てい</hi>泣<hi rend="small">きふ</hi>すればすなはち乳汁<hi rend="small">ちゝ</hi>を哺<hi rend="small">のま</hi>せ候ゆゑ小兒の腹<hi rend="small">ふく</hi>中<hi rend="small">ちう</hi>常<hi rend="small">つね</hi></ab>
+<ab xml:id="c011R06" type="column" n="R06">に充<hi rend="small">じう</hi>滿<hi rend="small">まん</hi>して消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>する暇<hi rend="small">ひま</hi>なく候小兒といふものは<unclear>飽</unclear><hi rend="small">あき</hi>れ</ab>
+<ab xml:id="c011R07" type="column" n="R07">なば口<hi rend="small">くち</hi>より出<hi rend="small">で</hi>れはてハ哺<hi rend="small">のま</hi>むものなり又を又啼<hi rend="small">なか</hi>せぬやう</ab>
+<ab xml:id="c011R08" type="column" n="R08">にとて晝<hi rend="small">ちう</hi>夜<hi rend="small">や</hi>懷<hi rend="small">ふところ</hi>を放<hi rend="small">はな</hi>さず抱<hi rend="small">いだ</hi>き<unclear>かゝへ</unclear>居<hi rend="small">を</hi>ては手足<hi rend="small">てあし</hi>の骨<hi rend="small">ほね</hi>肉<hi rend="small">にく</hi></ab>
+<ab xml:id="c011R09" type="column" n="R09"><unclear>柔</unclear><hi rend="small">やはら</hi>く軟<hi rend="small">なん</hi>弱<hi rend="small">じやく</hi>にして行歩<hi rend="small">ぎやうぶ</hi>も遲<hi rend="small">おそ</hi>く成<hi rend="small">なり</hi>申候凡<hi rend="small">およそ</hi>人の壽<hi rend="small">じゆ</hi></ab>
+<ab xml:id="c011R10" type="column" n="R10">命<hi rend="small">めう</hi>ハ百<hi rend="small">ひやく</hi>歳<hi rend="small">さい</hi>としたるものにて初<hi rend="small">しよ</hi>生<hi rend="small">しやう</hi>より百歳に至<hi rend="small">いた</hi>るまで</ab>
+<ab xml:id="c011L01" type="column" n="L01">の生<hi rend="small">せい</hi>氣<hi rend="small">き</hi>十分に保<hi rend="small">たも</hi>ち候もの故時々<unclear>發</unclear><hi rend="small">はつ</hi>勢<hi rend="small">せい</hi>して氣<hi rend="small">き</hi></ab>
+<ab xml:id="c011L02" type="column" n="L02">を洩<hi rend="small">もら</hi>さゞれば生<hi rend="small">せい</hi>氣<hi rend="small">き</hi>却<hi rend="small">かへつ</hi>て内<hi rend="small">うち</hi>に欝<hi rend="small">うつ</hi>滯<hi rend="small">たい</hi>して害<hi rend="small">がい</hi>を生<hi rend="small">しやう</hi>じ</ab>
+<ab xml:id="c011L03" type="column" n="L03">申候小兒ハ隨ひ泣<hi rend="small">なか</hi>せ候が宜候啼<hi rend="small">なく</hi>泣<hi rend="small">なみだ</hi>に逢<hi rend="small">あ</hi>ひて鬱<hi rend="small">うつ</hi>滯<hi rend="small">たい</hi></ab>
+<ab xml:id="c011L04" type="column" n="L04">の氣<hi rend="small">き</hi>も洩<hi rend="small">も</hi>れ又に手足<hi rend="small">てあし</hi>を拂<hi rend="small">うごか</hi>し候故おのづから筋<hi rend="small">すぢ</hi></ab>
+<ab xml:id="c011L05" type="column" n="L05">骨<hi rend="small">ほね</hi>も固<hi rend="small">かた</hi>まり丈<hi rend="small">ぢやう</hi>夫<hi rend="small">ぶ</hi>に成<hi rend="small">なり</hi>申候ものに候是故に乳母<hi rend="small">うば</hi>にて</ab>
+<ab xml:id="c011L06" type="column" n="L06">養<hi rend="small">やう</hi>育<hi rend="small">いく</hi>いたし候へば或<hi rend="small">あるひ</hi>ハ背<hi rend="small">せ</hi>負<hi rend="small">おひ</hi>或ハ抱<hi rend="small">いだ</hi>きて所<hi rend="small">しよ</hi>々へかけ</ab>
+<ab xml:id="c011L07" type="column" n="L07">歩<hi rend="small">ある</hi>き遊<hi rend="small">あそ</hi>び候故に乳汁<hi rend="small">ちゝ</hi>もよく熟<hi rend="small">じゆく</hi>化<hi rend="small">くわ</hi>いたし候且<hi rend="small">かつ</hi>又<hi rend="small">また</hi></ab>
+<ab xml:id="c011L08" type="column" n="L08">におふく母<hi rend="small">はゝ</hi>親<hi rend="small">おや</hi>とは違<hi rend="small">ちが</hi>ひ乳汁<hi rend="small">ちゝ</hi>をも哺<hi rend="small">のま</hi>せ候はゞ</ab>
+<ab xml:id="c011L09" type="column" n="L09">せず此<hi rend="small">こ</hi>處に寝<hi rend="small">ね</hi>させ彼<hi rend="small">かし</hi>處<hi rend="small">こ</hi>にころがせ置<hi rend="small">おき</hi>申るはこそ</ab>
+<ab xml:id="c011L10" type="column" n="L10">乳汁<hi rend="small">ちゝ</hi>を與<hi rend="small">あた</hi>ふるによりて小兒の腹中もよく消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>して</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">骨節<hi rend="small">ほねぶし</hi>もよく固<hi rend="small">かた</hi>まり健<hi rend="small">すこやか</hi>に生長<hi rend="small">せいちやう</hi>いたし申候なり然るに</ab>
+<ab xml:id="c012R02" type="column" n="R02">母の乳汁<hi rend="small">ちゝ</hi>の其<hi rend="small">その</hi>子に惡<hi rend="small">あし</hi>きといふ<unclear>定</unclear><hi rend="small">さだめ</hi>はなしとてみづから</ab>
+<ab xml:id="c012R03" type="column" n="R03">乳<hi rend="small">にう</hi>養<hi rend="small">やう</hi>する人々まれに大に<unclear>誤</unclear>ありしならず熟<hi rend="small">じゆく</hi>化<hi rend="small">くわ</hi>せざる</ab>
+<ab xml:id="c012R04" type="column" n="R04">乳汁<hi rend="small">ちゝ</hi>を晝<hi rend="small">ちう</hi>夜<hi rend="small">や</hi>に哺<hi rend="small">のま</hi>せ消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>の暇<hi rend="small">ひま</hi>なき故に遂<hi rend="small">つひ</hi>に吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi>の</ab>
+<ab xml:id="c012R05" type="column" n="R05"><unclear>病</unclear><hi rend="small">やまひ</hi>を生<hi rend="small">しやう</hi>じ末<hi rend="small">すゑ</hi>は慢<hi rend="small">まん</hi>驚<hi rend="small">きやう</hi>となりて不<hi rend="small">ふ</hi>治<hi rend="small">ぢ</hi>に至<hi rend="small">いた</hi>れり若<hi rend="small">もし</hi>幸<hi rend="small">さいはひ</hi>し</ab>
+<ab xml:id="c012R06" type="column" n="R06">て吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi>なからば生長<hi rend="small">せいちやう</hi>するも色<hi rend="small">いろ</hi>青<hi rend="small">あを</hi>く病<hi rend="small">びやう</hi>身<hi rend="small">しん</hi>者<hi rend="small">もの</hi>と</ab>
+<ab xml:id="c012R07" type="column" n="R07">なり日<hi rend="small">ひ</hi>陰<hi rend="small">かげ</hi>濕地<hi rend="small">しけぢ</hi>の草<hi rend="small">くさ</hi>木<hi rend="small">き</hi>の如<hi rend="small">ごと</hi>く延育<hi rend="small">のびそだ</hi>ては延<hi rend="small">のび</hi>たれども中<hi rend="small">ちう</hi></ab>
+<ab xml:id="c012R08" type="column" n="R08">途<hi rend="small">と</hi>にて或<hi rend="small">あるひ</hi>ハ虫<hi rend="small">むし</hi>氣<hi rend="small">け</hi>さし或<hi rend="small">あるひ</hi>ハ枯<hi rend="small">かれ</hi>朽<hi rend="small">くち</hi>るがごとくに遂<hi rend="small">つひ</hi>に是</ab>
+<ab xml:id="c012R09" type="column" n="R09">も病<hi rend="small">びやう</hi>疾を生じ又不治<hi rend="small">ふぢ</hi>に至<hi rend="small">いた</hi>れ是<hi rend="small">これ</hi>父母<hi rend="small">おや</hi>の慈悲<hi rend="small">じひ</hi>却<hi rend="small">かへつ</hi>て</ab>
+<ab xml:id="c012R10" type="column" n="R10">仇<hi rend="small">あだ</hi>となり申すにて候抑も母の乳汁<hi rend="small">ちゝ</hi>の其所生<hi rend="small">しよせい</hi>の兒<hi rend="small">こ</hi>に</ab>
+<ab xml:id="c012L01" type="column" n="L01">惡<hi rend="small">あし</hi>きといふ道理<hi rend="small">だうり</hi>なしといふは勿論<hi rend="small">もちろん</hi>のことなれども</ab>
+<ab xml:id="c012L02" type="column" n="L02">其<hi rend="small">その</hi>母<hi rend="small">はゝ</hi>たる人隨分<hi rend="small">ずゐぶん</hi>に身<hi rend="small">み</hi>を運動<hi rend="small">うんどう</hi>して乳汁<hi rend="small">ちゝ</hi>もよく熟<hi rend="small">じゆく</hi></ab>
+<ab xml:id="c012L03" type="column" n="L03">化<hi rend="small">くわ</hi>し年<hi rend="small">とし</hi>の子<hi rend="small">こ</hi>を織<hi rend="small">お</hi>る如<hi rend="small">ごと</hi>くに織<hi rend="small">しよく</hi>績<hi rend="small">せき</hi>の業<hi rend="small">わざ</hi>におのづから小兒</ab>
+<ab xml:id="c012L04" type="column" n="L04">をば兒保<hi rend="small">こもり</hi>に負<hi rend="small">おは</hi>せ出遣<hi rend="small">や</hi>りて其暇<hi rend="small">ひま</hi>には家事<hi rend="small">かじ</hi>を務<hi rend="small">つと</hi>め</ab>
+<ab xml:id="c012L05" type="column" n="L05">さて小兒空<hi rend="small">くう</hi>腹<hi rend="small">ふく</hi>に成り泣<hi rend="small">なき</hi>ふる時兒保<hi rend="small">こもり</hi>が歸<hi rend="small">かへ</hi>り來る折<hi rend="small">をり</hi>〳〵</ab>
+<ab xml:id="c012L06" type="column" n="L06">に乳汁<hi rend="small">ちゝ</hi>を與<hi rend="small">あた</hi>へて又兒保<hi rend="small">こもり</hi>に反<hi rend="small">かへ</hi>し其間<hi rend="small">あひだ</hi>ハ<unclear>厭</unclear><hi rend="small">うるさ</hi>かせぬ</ab>
+<ab xml:id="c012L07" type="column" n="L07">ほどにいたし候ハゞ是自然<hi rend="small">しぜん</hi>の養<hi rend="small">やう</hi>育<hi rend="small">いく</hi>にて此上<hi rend="small">このうへ</hi>はなく</ab>
+<ab xml:id="c012L08" type="column" n="L08">候へども迚<hi rend="small">とて</hi>もさやうには致<hi rend="small">え</hi>せぬものなり故に乳母<hi rend="small">うば</hi>を</ab>
+<ab xml:id="c012L09" type="column" n="L09">上策<hi rend="small">さく</hi>と申候なり一<hi rend="small">いち</hi>樣<hi rend="small">やう</hi>に申すべきにハ無之候へ共<hi rend="small">とも</hi></ab>
+<ab xml:id="c012L10" type="column" n="L10">大<hi rend="small">たい</hi>名<hi rend="small">みやう</hi>高<hi rend="small">かう</hi>家<hi rend="small">け</hi>には皆<hi rend="small">みな</hi>乳<hi rend="small">う</hi>母<hi rend="small">ば</hi>にて御<hi rend="small">ご</hi>養<hi rend="small">やう</hi>育<hi rend="small">いく</hi>なされ候<unclear>皆</unclear></ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">とても人に産<hi rend="small">うま</hi>せたる御兒<hi rend="small">こ</hi>にてはなく候へば自<hi rend="small">みづか</hi>ら</ab>
+<ab xml:id="c013R02" type="column" n="R02">御<hi rend="small">ご</hi>乳<hi rend="small">にう</hi>養<hi rend="small">やう</hi>あそばされ度<hi rend="small">たく</hi>おぼしめす方<hi rend="small">かた</hi>もまゝべく候へども</ab>
+<ab xml:id="c013R03" type="column" n="R03">彼<hi rend="small">かの</hi>熟<hi rend="small">じゆく</hi>化<hi rend="small">くわ</hi>せざる乳汁<hi rend="small">ちゝ</hi>を以<hi rend="small">もつ</hi>て御<hi rend="small">ご</hi>養<hi rend="small">やう</hi>育<hi rend="small">いく</hi>なされ候へば</ab>
+<ab xml:id="c013R04" type="column" n="R04">其御小兒の爲<hi rend="small">ため</hi>惡<hi rend="small">あし</hi>く候故に昔<hi rend="small">むかし</hi>よりかの如<hi rend="small">ごと</hi>く<unclear>先</unclear><hi rend="small">せん</hi>人</ab>
+<ab xml:id="c013R05" type="column" n="R05">の定<hi rend="small">さだ</hi>めおかれたるにて候</ab>
+<ab xml:id="c013R06" type="column" n="R06">一　小兒の衣<hi rend="small">い</hi>服<hi rend="small">ふく</hi>ハ綿<hi rend="small">めん</hi>布<hi rend="small">ふ</hi>ハ勿<hi rend="small">もち</hi>論<hi rend="small">ろん</hi>厚<hi rend="small">あつ</hi>衣<hi rend="small">ぎ</hi>ハ甚<hi rend="small">はなはだ</hi>宜<hi rend="small">よろ</hi>しからず候</ab>
+<ab xml:id="c013R07" type="column" n="R07">是もこの時生<hi rend="small">せい</hi>氣<hi rend="small">き</hi>十分に餘<hi rend="small">あま</hi>り候もの故に厚<hi rend="small">あつ</hi>ぎ多く</ab>
+<ab xml:id="c013R08" type="column" n="R08">せしめざれば氣<hi rend="small">き</hi>洩<hi rend="small">もれ</hi>がたくして却<hi rend="small">かへつ</hi>て欝<hi rend="small">うつ</hi>氣<hi rend="small">き</hi>を求<hi rend="small">もと</hi></ab>
+<ab xml:id="c013R09" type="column" n="R09">むる事を生<hi rend="small">しやう</hi>じ候ものに候近來市中<hi rend="small">しちう</hi>の人とかくに</ab>
+<ab xml:id="c013R10" type="column" n="R10"><unclear>心</unclear><hi rend="small">しん</hi><unclear>肺</unclear><hi rend="small">はい</hi>互<hi rend="small">たがひ</hi>に意<hi rend="small">い</hi>氣<hi rend="small">き</hi>を張<hi rend="small">はり</hi>て我<hi rend="small">われ</hi>おとらじと好衣<hi rend="small">よききぬ</hi>を</ab>
+<ab xml:id="c013L01" type="column" n="L01">着<hi rend="small">き</hi>せ厚<hi rend="small">あつ</hi>衣<hi rend="small">ぎ</hi>をさせ候ハ實に<unclear>欺</unclear><hi rend="small">なげ</hi>かしき事に候其の</ab>
+<ab xml:id="c013L02" type="column" n="L02">此ころならず近世<hi rend="small">きんせい</hi>ハ飲<hi rend="small">いん</hi>食<hi rend="small">しよく</hi>の物いと〳〵<unclear>多</unclear><hi rend="small">た</hi><unclear>奢</unclear><hi rend="small">しや</hi>になり</ab>
+<ab xml:id="c013L03" type="column" n="L03">村<hi rend="small">むら</hi>落にまでも砂<hi rend="small">さ</hi>糖<hi rend="small">たう</hi>製<hi rend="small">せい</hi>の菓<hi rend="small">くわ</hi>子<hi rend="small">し</hi>多<hi rend="small">おほ</hi>く出<hi rend="small">いで</hi>來<hi rend="small">き</hi>て小兒の</ab>
+<ab xml:id="c013L04" type="column" n="L04">害<hi rend="small">がい</hi>をなすこと少<hi rend="small">すくな</hi>からず候拙老ハ<unclear>近年</unclear>に砂<hi rend="small">さ</hi>糖<hi rend="small">たう</hi>といふ</ab>
+<ab xml:id="c013L05" type="column" n="L05">物なくば小兒の夭<hi rend="small">えう</hi>亡<hi rend="small">ばう</hi>大半有ぬかれ候<unclear>なむ</unclear>と存候</ab>
+<ab xml:id="c013L06" type="column" n="L06">抑<hi rend="small">そも</hi>〳〵砂<hi rend="small">さ</hi>糖<hi rend="small">たう</hi>ハ甘<hi rend="small">あま</hi>きに過<hi rend="small">すぎ</hi>て腹<hi rend="small">ふく</hi>中<hi rend="small">ちう</hi>に沈<hi rend="small">ぢん</hi>滯<hi rend="small">たい</hi>する物なり</ab>
+<ab xml:id="c013L07" type="column" n="L07">故に生<hi rend="small">せい</hi>氣<hi rend="small">き</hi>の活<hi rend="small">くわつ</hi>動<hi rend="small">どう</hi>を自<hi rend="small">じ</hi>然<hi rend="small">ねん</hi>に沈<hi rend="small">ぢん</hi>滯<hi rend="small">たい</hi>せしめて欝<hi rend="small">うつ</hi>熱<hi rend="small">ねつ</hi>を</ab>
+<ab xml:id="c013L08" type="column" n="L08">生<hi rend="small">しやう</hi>ず欝<hi rend="small">うつ</hi>熱<hi rend="small">ねつ</hi>ハ骨<hi rend="small">こつ</hi>髓<hi rend="small">ずゐ</hi>に付<hi rend="small">つく</hi>故に此砂<hi rend="small">さ</hi>糖<hi rend="small">たう</hi>を多<hi rend="small">おほ</hi>く食<hi rend="small">しよく</hi>する</ab>
+<ab xml:id="c013L09" type="column" n="L09">小兒ハ先齒<hi rend="small">は</hi>を損<hi rend="small">そん</hi>ず是を世に虫<hi rend="small">むし</hi>喰<hi rend="small">くひ</hi>齒<hi rend="small">ば</hi>と申候是虫<hi rend="small">むし</hi></ab>
+<ab xml:id="c013L10" type="column" n="L10">の喰<hi rend="small">くふ</hi>には非<hi rend="small">あら</hi>ず欝<hi rend="small">うつ</hi>熱<hi rend="small">ねつ</hi>に蒸<hi rend="small">むせ</hi>て<unclear>朽</unclear><hi rend="small">くち</hi>の<unclear>音</unclear>く〳〵來<hi rend="small">きた</hi>申候</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">是より漸<hi rend="small">ぜん</hi>々に骨蒸<hi rend="small">こつじやう</hi>熱<hi rend="small">ねつ</hi>となり終<hi rend="small">つひ</hi>に痼<hi rend="small">こ</hi>勞<hi rend="small">らう</hi>となり申候</ab>
+<ab xml:id="c014R02" type="column" n="R02">大人にても此砂<hi rend="small">さ</hi>糖<hi rend="small">たう</hi>を好<hi rend="small">この</hi>み喰<hi rend="small">くふ</hi>ふ人ハ老<hi rend="small">らう</hi>境<hi rend="small">きやう</hi>に至<hi rend="small">いた</hi>るまで</ab>
+<ab xml:id="c014R03" type="column" n="R03">齒<hi rend="small">は</hi>の患<hi rend="small">うれひ</hi>なき人ハ少<hi rend="small">すくな</hi>く候然れども此物目<hi rend="small">もく</hi>前<hi rend="small">ぜん</hi>の害<hi rend="small">がい</hi>と</ab>
+<ab xml:id="c014R04" type="column" n="R04">ならざる故に世人其害を知<hi rend="small">し</hi>らず小兒を愛<hi rend="small">あい</hi>して常に</ab>
+<ab xml:id="c014R05" type="column" n="R05">是を與<hi rend="small">あた</hi>ふ適<hi rend="small">たま〳〵</hi>に之を制<hi rend="small">せい</hi>する人あれば黑<hi rend="small">くろ</hi>砂<hi rend="small">ざ</hi>糖<hi rend="small">たう</hi>ハ惡<hi rend="small">あし</hi>けれど</ab>
+<ab xml:id="c014R06" type="column" n="R06">白<hi rend="small">しろ</hi>砂<hi rend="small">ざ</hi>糖<hi rend="small">たう</hi>ならむと與<hi rend="small">あた</hi>ふといふ是牡<hi rend="small">を</hi>蠣<hi rend="small">かき</hi>が鼻<hi rend="small">はな</hi>たれを笑<hi rend="small">わら</hi>ふに候</ab>
+<ab xml:id="c014R07" type="column" n="R07">黑<hi rend="small">くろ</hi>も白<hi rend="small">しろ</hi>も同じく砂糖なれば五十歩<hi rend="small">ごじつぽ</hi>遁<hi rend="small">にげ</hi>て百歩<hi rend="small">ひやくぽ</hi>あるを</ab>
+<ab xml:id="c014R08" type="column" n="R08">笑<hi rend="small">わら</hi>ふといふたとへに等<hi rend="small">ひと</hi>しく候又その甚<hi rend="small">はなはだ</hi>しきに至<hi rend="small">いた</hi>りては</ab>
+<ab xml:id="c014R09" type="column" n="R09">吾<hi rend="small">わが</hi>小兒ハ麁<hi rend="small">そ</hi>菓<hi rend="small">くわ</hi>子<hi rend="small">し</hi>をば口にもせず只アルヘイタウなど</ab>
+<ab xml:id="c014R10" type="column" n="R10">なれば喰ふなどいひて喜<hi rend="small">よろこ</hi>ぶ是吾<hi rend="small">わが</hi>兒<hi rend="small">こ</hi>の生<hi rend="small">しやう</hi>を損<hi rend="small">そこな</hi>ふこと</ab>
+<ab xml:id="c014L01" type="column" n="L01">をしらざるのみか小兒の奢<hi rend="small">おごり</hi>に習<hi rend="small">なら</hi>ふ事を賞<hi rend="small">ほめ</hi>るなり</ab>
+<ab xml:id="c014L02" type="column" n="L02">媚<hi rend="small">ひ</hi>諛<hi rend="small">ゆ</hi>の徒<hi rend="small">ともがら</hi>これを稱<hi rend="small">ほめ</hi>れば喜<hi rend="small">よろこ</hi>び忠誠の人<unclear>諫</unclear><hi rend="small">いさ</hi>むれば或<hi rend="small">あるひ</hi></ab>
+<ab xml:id="c014L03" type="column" n="L03">時には心中に怒<hi rend="small">いか</hi>る惑<hi rend="small">まどひ</hi>の甚<hi rend="small">はなはだ</hi>しきに候さ<unclear>や</unclear><unclear>う</unclear>にして</ab>
+<ab xml:id="c014L04" type="column" n="L04">小兒を育<hi rend="small">そだ</hi>つれば幸<hi rend="small">さいはひ</hi>に生長<hi rend="small">せいちやう</hi>するも氣質<hi rend="small">きしつ</hi><unclear>先</unclear><hi rend="small">まづ</hi>に</ab>
+<ab xml:id="c014L05" type="column" n="L05">なり病<hi rend="small">びやう</hi>氣<hi rend="small">き</hi>を生じ喜<hi rend="small">き</hi>怒<hi rend="small">ど</hi>常<hi rend="small">つね</hi>ならず其甚<hi rend="small">はなはだ</hi>しきは</ab>
+<ab xml:id="c014L06" type="column" n="L06">癇<hi rend="small">かん</hi>癪<hi rend="small">しやく</hi>を發<hi rend="small">はつ</hi>し聊<hi rend="small">いさゝか</hi>も意<hi rend="small">こゝろ</hi>の如<hi rend="small">ごと</hi>くならざれば天<hi rend="small">そら</hi>を呼<hi rend="small">よ</hi>び口<hi rend="small">くち</hi></ab>
+<ab xml:id="c014L07" type="column" n="L07">喝<hi rend="small">かつ</hi>手足<hi rend="small">てあし</hi>頓<hi rend="small">とん</hi>擲<hi rend="small">てき</hi>などに至れ是を怖<hi rend="small">おそ</hi>れて家内<hi rend="small">うち</hi>の人</ab>
+<ab xml:id="c014L08" type="column" n="L08">皆<hi rend="small">みな</hi>其意に背<hi rend="small">そむ</hi>かぬやうにして欲<hi rend="small">ほし</hi>物<hi rend="small">もの</hi>に與<hi rend="small">あた</hi>へぬなく放肆<hi rend="small">ほうし</hi>なれ</ab>
+<ab xml:id="c014L09" type="column" n="L09">ば病<hi rend="small">びやう</hi>氣<hi rend="small">き</hi>は<unclear>彌</unclear>增<hi rend="small">ぞう</hi>長<hi rend="small">ちやう</hi>して遂<hi rend="small">つひ</hi>に瘋<hi rend="small">ふう</hi>癲<hi rend="small">てん</hi>の廢<hi rend="small">はい</hi>人<hi rend="small">じん</hi>となり<hi rend="small">なり</hi></ab>
+<ab xml:id="c014L10" type="column" n="L10">或ハ其<hi rend="small">その</hi><unclear>狂</unclear><hi rend="small">きやう</hi><unclear>人</unclear><hi rend="small">じん</hi>と成<hi rend="small">なり</hi>てあるハ身<hi rend="small">み</hi>を失<hi rend="small">うしな</hi>ひ家<hi rend="small">いへ</hi>を亡<hi rend="small">ほろ</hi>ぼ</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">すに至り申べく候今世中分<hi rend="small">ちうぶん</hi>以上此憂<hi rend="small">うれひ</hi>に罹<hi rend="small">かゝ</hi>らざれ</ab>
+<ab xml:id="c015R02" type="column" n="R02">は稀<hi rend="small">まれ</hi>なり歎<hi rend="small">たん</hi>息<hi rend="small">そく</hi>の至りに候是故に拙老ハ人に</ab>
+<ab xml:id="c015R03" type="column" n="R03">小兒をば貧<hi rend="small">びん</hi>乏<hi rend="small">ぼう</hi>人<hi rend="small">にん</hi>育<hi rend="small">そだて</hi>にするを第<hi rend="small">だい</hi>一として人々に</ab>
+<ab xml:id="c015R04" type="column" n="R04">諭<hi rend="small">さと</hi>し申候貧<hi rend="small">びん</hi>乏<hi rend="small">ぼう</hi>人<hi rend="small">にん</hi>も子<hi rend="small">こ</hi>を愛<hi rend="small">あい</hi>することにかはりハ</ab>
+<ab xml:id="c015R05" type="column" n="R05">無之候へども渡<hi rend="small">と</hi>世<hi rend="small">せい</hi>に追<hi rend="small">おは</hi>れ候ゆゑ先乳汁<hi rend="small">ちゝ</hi>を哺<hi rend="small">のま</hi>し</ab>
+<ab xml:id="c015R06" type="column" n="R06">つゞけては居らず候又其あらましを申候はゞ少<hi rend="small">せう</hi>小兒の</ab>
+<ab xml:id="c015R07" type="column" n="R07">時ハ子守<hi rend="small">こもり</hi>を雇<hi rend="small">やと</hi>ひ脊<hi rend="small">せ</hi>におはせ出して織機<hi rend="small">おりはた</hi>などを</ab>
+<ab xml:id="c015R08" type="column" n="R08">專<hi rend="small">もつぱ</hi>らに致したま〳〵小兒空<hi rend="small">くう</hi>腹<hi rend="small">ふく</hi>になり泣<hi rend="small">なき</hi>來<hi rend="small">き</hi>たる間<hi rend="small">ま</hi>に</ab>
+<ab xml:id="c015R09" type="column" n="R09">子守<hi rend="small">こもり</hi>歸<hi rend="small">かへ</hi>り來り候へば其機<hi rend="small">はた</hi>の傍<hi rend="small">かたはら</hi>におろさせ置<hi rend="small">おき</hi>子守<hi rend="small">こもり</hi>を</ab>
+<ab xml:id="c015R10" type="column" n="R10">ば茶<hi rend="small">ちや</hi>を燒<hi rend="small">たか</hi>せて己<hi rend="small">おのれ</hi>ハ猶機<hi rend="small">はた</hi>を織<hi rend="small">お</hi>る小兒ハ頻<hi rend="small">しき</hi>りに泣<hi rend="small">なき</hi>て</ab>
+<ab xml:id="c015L01" type="column" n="L01">手を揮<hi rend="small">ふり</hi>足<hi rend="small">あし</hi>を拋<hi rend="small">なげだ</hi>して渾<hi rend="small">こん</hi>身<hi rend="small">しん</hi>休<hi rend="small">やす</hi>めず此時に啼<hi rend="small">なく</hi></ab>
+<ab xml:id="c015L02" type="column" n="L02">事にならず遂<hi rend="small">つひ</hi>に機<hi rend="small">はた</hi>の上に抱<hi rend="small">いだ</hi>き挙<hi rend="small">あげ</hi>てこの時十分に熟<hi rend="small">じゆく</hi>化<hi rend="small">くわ</hi>したる</ab>
+<ab xml:id="c015L03" type="column" n="L03">乳汁<hi rend="small">ちゝ</hi>を與<hi rend="small">あた</hi>ふれば小兒ハ乳<hi rend="small">ち</hi>房<hi rend="small">ぶさ</hi>にかぢりつきて哺<hi rend="small">のむ</hi>其</ab>
+<ab xml:id="c015L04" type="column" n="L04">味<hi rend="small">あぢ</hi>ひ何<hi rend="small">なに</hi>ぞ<unclear>よの常</unclear>ならむ此飢<hi rend="small">うゑ</hi>る時ハ糟<hi rend="small">さう</hi>糠<hi rend="small">かう</hi>も肉<hi rend="small">にく</hi>の如<hi rend="small">ごと</hi>し</ab>
+<ab xml:id="c015L05" type="column" n="L05">と申すやうに候されど斯<hi rend="small">かく</hi>て小兒も腹<hi rend="small">ふく</hi>滿<hi rend="small">まん</hi>ぬれば</ab>
+<ab xml:id="c015L06" type="column" n="L06">乳<hi rend="small">ち</hi>房<hi rend="small">ぶさ</hi>を放<hi rend="small">はな</hi>ちて母<hi rend="small">はゝ</hi>の顏<hi rend="small">かほ</hi>を見て笑<hi rend="small">わら</hi>ふ此時母が愛<hi rend="small">あい</hi></ab>
+<ab xml:id="c015L07" type="column" n="L07">情<hi rend="small">じやう</hi>いかばかりあらむに又子守<hi rend="small">こもり</hi>の背<hi rend="small">せ</hi>に結<hi rend="small">ゆ</hi>ひ付て</ab>
+<ab xml:id="c015L08" type="column" n="L08">出しやれ既<hi rend="small">すで</hi>に茶<hi rend="small">ちや</hi>ハ煮<hi rend="small">にへ</hi>けれども夫<hi rend="small">をつと</hi>が農<hi rend="small">のう</hi>業<hi rend="small">げう</hi>より</ab>
+<ab xml:id="c015L09" type="column" n="L09">歸<hi rend="small">かへ</hi>り來るを待がてら猶機<hi rend="small">はた</hi>を織<hi rend="small">お</hi>り<unclear>ず</unclear>夫<hi rend="small">をつと</hi>歸<hi rend="small">かへ</hi>り</ab>
+<ab xml:id="c015L10" type="column" n="L10">來れば五つに晝<hi rend="small">ちう</hi>食<hi rend="small">じき</hi>たべて後小兒を呼<hi rend="small">よび</hi>て子守<hi rend="small">こもり</hi></ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">に晝食<hi rend="small">ちうじき</hi>をさせ候此間ハ父が暫く小兒を弄て母ハ</ab>
+<ab xml:id="c016R02" type="column" n="R02">又機<hi rend="small">はた</hi>に上<hi rend="small">あが</hi>れり父暫<hi rend="small">しばら</hi>く煙草<hi rend="small">たばこ</hi>をくゆらせつゝ小兒</ab>
+<ab xml:id="c016R03" type="column" n="R03">を<unclear>手</unclear>こり居<hi rend="small">を</hi>させ又農<hi rend="small">のう</hi>業<hi rend="small">げう</hi>に出ゆきば子守<hi rend="small">こもり</hi>も食<hi rend="small">しよく</hi></ab>
+<ab xml:id="c016R04" type="column" n="R04">事<hi rend="small">じ</hi>すませて人々に飯<hi rend="small">いひ</hi>筒<hi rend="small">げ</hi>を洗<hi rend="small">あら</hi>ふなどいたして</ab>
+<ab xml:id="c016R05" type="column" n="R05">母ハ又小兒を機<hi rend="small">はた</hi>の上に抱<hi rend="small">いだ</hi>き挙<hi rend="small">あげ</hi>て乳汁<hi rend="small">ちゝ</hi>を<unclear>與</unclear>又</ab>
+<ab xml:id="c016R06" type="column" n="R06">子守<hi rend="small">こもり</hi>が背<hi rend="small">おひ</hi>てうち片<hi rend="small">かた</hi>づけぬまゝば又背<hi rend="small">せ</hi>に結<hi rend="small">ゆひ</hi>付てやれ</ab>
+<ab xml:id="c016R07" type="column" n="R07">如此にして育<hi rend="small">そだて</hi>候ゆゑに故に小兒ハいと健<hi rend="small">すこやか</hi>に生長<hi rend="small">せいちやう</hi></ab>
+<ab xml:id="c016R08" type="column" n="R08">して何の病もなし此小兒五六歳にもなれば</ab>
+<ab xml:id="c016R09" type="column" n="R09">何<hi rend="small">か</hi>たくれと物ほしがれども素<hi rend="small">もと</hi>より貧<hi rend="small">ひん</hi>なれば砂<hi rend="small">さ</hi></ab>
+<ab xml:id="c016R10" type="column" n="R10">糖<hi rend="small">たう</hi>製<hi rend="small">せい</hi>の物ハ得<hi rend="small">え</hi>與<hi rend="small">あた</hi>へずやう〳〵に桃<hi rend="small">もゝ</hi>に柿<hi rend="small">かき</hi>に<unclear>秋</unclear><hi rend="small">あき</hi>來</ab>
+<ab xml:id="c016L01" type="column" n="L01">あたふるまで故に虫<hi rend="small">むし</hi>喰<hi rend="small">くひ</hi>齒<hi rend="small">ば</hi>にもならず五<hi rend="small">ご</hi>疳<hi rend="small">かん</hi>の患<hi rend="small">うれひ</hi>も</ab>
+<ab xml:id="c016L02" type="column" n="L02">なし痘<hi rend="small">とう</hi>瘡<hi rend="small">さう</hi>麻<hi rend="small">ま</hi>疹<hi rend="small">しん</hi>の如き大患<hi rend="small">くわん</hi>に罹<hi rend="small">かゝ</hi>るといへども大</ab>
+<ab xml:id="c016L03" type="column" n="L03">抵<hi rend="small">てい</hi>ハ凌<hi rend="small">しのぎ</hi>つべし衣<hi rend="small">い</hi>服<hi rend="small">ふく</hi>もやう〳〵寒<hi rend="small">かん</hi>氣<hi rend="small">き</hi>を防<hi rend="small">ふせ</hi>ぐのみにて</ab>
+<ab xml:id="c016L04" type="column" n="L04">薄<hi rend="small">うす</hi>衣<hi rend="small">ぎ</hi>に慣ぬれば風<hi rend="small">ふう</hi>邪<hi rend="small">じや</hi>に犯<hi rend="small">をか</hi>さるゝことも少<hi rend="small">すく</hi>なし</ab>
+<ab xml:id="c016L05" type="column" n="L05">中<hi rend="small">ちう</hi>人<hi rend="small">じん</hi>以上ハ是と<unclear>うらおもて</unclear>の違<hi rend="small">ちが</hi>ひありされど中人</ab>
+<ab xml:id="c016L06" type="column" n="L06">以上にても<unclear>格</unclear><hi rend="small">かく</hi>好の如く候て申すには無之<unclear>段</unclear><hi rend="small">だん</hi>々<hi rend="small">〳〵</hi></ab>
+<ab xml:id="c016L07" type="column" n="L07">に故<hi rend="small">こと</hi>に育<hi rend="small">そだ</hi>つべき事なれども貧<hi rend="small">ひん</hi>者<hi rend="small">しや</hi>の小兒の壯健<hi rend="small">すこやか</hi></ab>
+<ab xml:id="c016L08" type="column" n="L08">なるを見て富<hi rend="small">ふ</hi>人<hi rend="small">じん</hi>の小兒を<unclear>其</unclear>育<hi rend="small">そだて</hi>やうにて<unclear>候ず</unclear></ab>
+<ab xml:id="c016L09" type="column" n="L09">壯健<hi rend="small">すこやか</hi>なるべき決<hi rend="small">けつ</hi>と申候なり今貧<hi rend="small">びん</hi>乏<hi rend="small">ぼう</hi>人<hi rend="small">にん</hi>育<hi rend="small">そだて</hi>と申</ab>
+<ab xml:id="c016L10" type="column" n="L10">事ハ第一に乳母<hi rend="small">うば</hi>にて育<hi rend="small">そだ</hi>て小兒に乳汁<hi rend="small">ちゝ</hi>の<unclear>余</unclear><hi rend="small">よ</hi><unclear>補</unclear><hi rend="small">ほ</hi>を</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01"><unclear>さぬ</unclear>位運<hi rend="small">うん</hi>動<hi rend="small">どう</hi>を專<hi rend="small">もつぱ</hi>らにさせ衣服ハ綿<hi rend="small">めん</hi>布<hi rend="small">ぷ</hi>を用<hi rend="small">もちひ</hi>ず</ab>
+<ab xml:id="c017R02" type="column" n="R02">薄<hi rend="small">うす</hi>服<hi rend="small">ぎ</hi>にて<unclear>骨</unclear><hi rend="small">ほね</hi>折<hi rend="small">おり</hi>をさせ食事ハ厚<hi rend="small">こう</hi>味<hi rend="small">み</hi>を用<hi rend="small">もちひ</hi>ず麁<hi rend="small">そ</hi></ab>
+<ab xml:id="c017R03" type="column" n="R03">食<hi rend="small">しよく</hi>をさせ砂<hi rend="small">さ</hi>糖<hi rend="small">たう</hi>ハ勿<hi rend="small">もち</hi>論<hi rend="small">ろん</hi>魚<hi rend="small">ぎよ</hi>肉<hi rend="small">にく</hi>とても味<hi rend="small">あぢ</hi>ひ濃<hi rend="small">こは</hi>き物を</ab>
+<ab xml:id="c017R04" type="column" n="R04">擇<hi rend="small">えら</hi>び且朝夕には與<hi rend="small">あた</hi>ふべからず時としては二三分</ab>
+<ab xml:id="c017R05" type="column" n="R05">に與<hi rend="small">あた</hi>ふべし<unclear>且</unclear>乳汁<hi rend="small">ちゝ</hi>を哺<hi rend="small">のむ</hi>間<hi rend="small">あひだ</hi>ハ食事ハ強<hi rend="small">しひ</hi>て</ab>
+<ab xml:id="c017R06" type="column" n="R06">進<hi rend="small">すゝ</hi>むべからず乳汁ざかりにて濟<hi rend="small">すま</hi>せ申候べく強<hi rend="small">しひ</hi>て</ab>
+<ab xml:id="c017R07" type="column" n="R07">欲<hi rend="small">この</hi>む時ハ少<hi rend="small">すこ</hi>しづゝは與<hi rend="small">あた</hi>へ候も宜候へども<unclear>むやに</unclear></ab>
+<ab xml:id="c017R08" type="column" n="R08">食事をさすれば後<hi rend="small">のち</hi>のち太<hi rend="small">ふと</hi>く成<hi rend="small">なり</hi>て惡<hi rend="small">あし</hi>くすれば壁<hi rend="small">かべ</hi></ab>
+<ab xml:id="c017R09" type="column" n="R09">土<hi rend="small">つち</hi>炭<hi rend="small">すみ</hi>など好<hi rend="small">この</hi>み喰<hi rend="small">くら</hi>ふやうになり穀<hi rend="small">こく</hi>痢<hi rend="small">り</hi>などの病<hi rend="small">やまひ</hi>と</ab>
+<ab xml:id="c017R10" type="column" n="R10">成申候尤可愼事に候さて又食事も能致候</ab>
+<ab xml:id="c017L01" type="column" n="L01">やうに成<hi rend="small">なり</hi>候ハゞ菓<hi rend="small">くわ</hi>子は果<hi rend="small">くだ</hi>物<hi rend="small">もの</hi>丈何にても柿<hi rend="small">かき</hi>蜜<hi rend="small">み</hi>柑<hi rend="small">かん</hi></ab>
+<ab xml:id="c017L02" type="column" n="L02">の類<hi rend="small">るい</hi>ハ少<hi rend="small">すこ</hi>しづゝハ苦<hi rend="small">くる</hi>しからず候柿<hi rend="small">かき</hi>蜜柑<hi rend="small">みかん</hi>の類<hi rend="small">るい</hi>ハ</ab>
+<ab xml:id="c017L03" type="column" n="L03">假令<hi rend="small">たとひ</hi>あたり候ても一時<hi rend="small">いちじ</hi>の食<hi rend="small">しよく</hi>傷<hi rend="small">しやう</hi>にて濟<hi rend="small">すみ</hi>申候砂<hi rend="small">さ</hi>糖<hi rend="small">たう</hi></ab>
+<ab xml:id="c017L04" type="column" n="L04">類<hi rend="small">るい</hi>ハ眼<hi rend="small">がん</hi>前<hi rend="small">ぜん</hi>に其害<hi rend="small">がい</hi>を覺<hi rend="small">おぼえ</hi>ぬもの故にて害<hi rend="small">がい</hi>を受<hi rend="small">うけ</hi>候</ab>
+<ab xml:id="c017L05" type="column" n="L05">先其事を貧<hi rend="small">びん</hi>乏<hi rend="small">ぼう</hi>人<hi rend="small">にん</hi>育<hi rend="small">そだて</hi>と申候なり貧者<hi rend="small">ひんしや</hi>の兒<hi rend="small">こ</hi>は</ab>
+<ab xml:id="c017L06" type="column" n="L06">麁<hi rend="small">そ</hi>食<hi rend="small">しよく</hi>のみにして平食<hi rend="small">ひらぐひ</hi>をせぬ故に脾<hi rend="small">ひ</hi>胃<hi rend="small">ゐ</hi>を損<hi rend="small">そん</hi>ずる</ab>
+<ab xml:id="c017L07" type="column" n="L07">事もなく運<hi rend="small">うん</hi>動<hi rend="small">どう</hi>も健<hi rend="small">すこやか</hi>にして大抵<hi rend="small">たいてい</hi>食<hi rend="small">しよく</hi>傷<hi rend="small">しやう</hi>ハ無之候</ab>
+<ab xml:id="c017L08" type="column" n="L08">中人<hi rend="small">ちうじん</hi>以上ハ美<hi rend="small">び</hi>食<hi rend="small">しよく</hi>飽<hi rend="small">あく</hi>までにさせ候故に脾胃<hi rend="small">ひゐ</hi>の運動<hi rend="small">うんどう</hi></ab>
+<ab xml:id="c017L09" type="column" n="L09">を損<hi rend="small">そん</hi>じて病を生<hi rend="small">しやう</hi>ず往々に麁<hi rend="small">そ</hi>食<hi rend="small">しよく</hi>をさせ麁<hi rend="small">そ</hi>服<hi rend="small">ふく</hi>を</ab>
+<ab xml:id="c017L10" type="column" n="L10">着するを恥<hi rend="small">はぢ</hi>の如く思ひ候は其を愛<hi rend="small">あい</hi>するには非<hi rend="small">あら</hi>ず</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">實に子を捨てなふと申すものに候元來<hi rend="small">ぐわんらい</hi>小兒のしら</ab>
+<ab xml:id="c018R02" type="column" n="R02">ぬ美<hi rend="small">び</hi>甘<hi rend="small">かん</hi>の物をわざ〳〵調<hi rend="small">とゝの</hi>へ喰<hi rend="small">くは</hi>せ味<hi rend="small">あぢ</hi>をしらせて惡<hi rend="small">あし</hi>き</ab>
+<ab xml:id="c018R03" type="column" n="R03">物をハくはぬなどゝいひ喜<hi rend="small">よろこ</hi>び強<hi rend="small">しひ</hi>て好<hi rend="small">この</hi>みもせぬ美<hi rend="small">び</hi>服<hi rend="small">ふく</hi></ab>
+<ab xml:id="c018R04" type="column" n="R04">を調<hi rend="small">とゝの</hi>へ着<hi rend="small">き</hi>せて附<hi rend="small">つけ</hi>智惠<hi rend="small">ぢゑ</hi>をして奢<hi rend="small">たごり</hi>侈を習<hi rend="small">なら</hi>はせなど</ab>
+<ab xml:id="c018R05" type="column" n="R05">すれ是を子の爲<hi rend="small">ため</hi>のよからぬこととしりつゝも眼<hi rend="small">がん</hi>前<hi rend="small">ぜん</hi></ab>
+<ab xml:id="c018R06" type="column" n="R06">の愛<hi rend="small">あい</hi>にひかれて吾心<hi rend="small">わがこゝろ</hi>を制<hi rend="small">せい</hi>すること不能<hi rend="small">あたはず</hi>て他<hi rend="small">た</hi>人<hi rend="small">にん</hi>へ</ab>
+<ab xml:id="c018R07" type="column" n="R07">ほとこし善<hi rend="small">ぜん</hi>を見てすればにて眞實<hi rend="small">しんじつ</hi>の慈<hi rend="small">じ</hi>愛<hi rend="small">あい</hi>といふ</ab>
+<ab xml:id="c018R08" type="column" n="R08">ものには無之候又小兒の食物に此ハ毒<hi rend="small">どく</hi>なりとては</ab>
+<ab xml:id="c018R09" type="column" n="R09"><unclear>愼</unclear><hi rend="small">つゝしみ</hi>などいひて食<hi rend="small">しよく</hi>禁<hi rend="small">きん</hi>をも嚴<hi rend="small">きびし</hi>くして常<hi rend="small">じやう</hi>食<hi rend="small">しよく</hi>の物</ab>
+<ab xml:id="c018R10" type="column" n="R10">をいへども十分に喰<hi rend="small">くは</hi>はしめず其上に十<hi rend="small">じつ</hi>歳<hi rend="small">さい</hi>ばかりに</ab>
+<ab xml:id="c018L01" type="column" n="L01">至<hi rend="small">いた</hi>るまでも奴<hi rend="small">ぬ</hi>婢<hi rend="small">ひ</hi>の背<hi rend="small">せ</hi>をかり負せなどして育<hi rend="small">そだ</hi>つる</ab>
+<ab xml:id="c018L02" type="column" n="L02">人あり是皆脾<hi rend="small">ひ</hi>胃<hi rend="small">ゐ</hi>の運<hi rend="small">うん</hi>動<hi rend="small">どう</hi>を助<hi rend="small">たす</hi>けざる故に脾<hi rend="small">ひ</hi>胃<hi rend="small">ゐ</hi></ab>
+<ab xml:id="c018L03" type="column" n="L03">も漸く弱<hi rend="small">よは</hi>く成<hi rend="small">なり</hi>申候此故に生<hi rend="small">せい</hi>長<hi rend="small">ちやう</hi>の後他<hi rend="small">ほか</hi>へ行て</ab>
+<ab xml:id="c018L04" type="column" n="L04">食事<hi rend="small">しよくじ</hi>せすれば腸<hi rend="small">ちやう</hi>胃<hi rend="small">ゐ</hi>に慣<hi rend="small">なれ</hi>ざる物多<hi rend="small">おほ</hi>くして</ab>
+<ab xml:id="c018L05" type="column" n="L05">屢<hi rend="small">しば〳〵</hi>食<hi rend="small">しよく</hi>傷<hi rend="small">しやう</hi>を生ずるものなり能く意<hi rend="small">こゝろ</hi>を用ふべき</ab>
+<ab xml:id="c018L06" type="column" n="L06">事に候</ab>
+<ab xml:id="c018L07" type="column" n="L07">一　乳<hi rend="small">う</hi>母<hi rend="small">ば</hi>をつかふに心得<hi rend="small">こゝろえ</hi>置き候こと候元<hi rend="small">ぐわん</hi>來<hi rend="small">らい</hi>乳<hi rend="small">う</hi>母<hi rend="small">ば</hi>奉公<hi rend="small">ぼうこう</hi>を</ab>
+<ab xml:id="c018L08" type="column" n="L08">するほどの者ハ常に麁食<hi rend="small">そしよく</hi>に慣<hi rend="small">なれ</hi>て肌<hi rend="small">はだ</hi><unclear>肉</unclear><hi rend="small">ふ</hi>の精<hi rend="small">さい</hi>強<hi rend="small">きやう</hi></ab>
+<ab xml:id="c018L09" type="column" n="L09">なるく惡<hi rend="small">あく</hi>食<hi rend="small">しよく</hi>し田植<hi rend="small">たうゑ</hi>麥<hi rend="small">むぎ</hi>打<hi rend="small">うち</hi>糸<hi rend="small">いと</hi>操<hi rend="small">くり</hi>機<hi rend="small">はた</hi>織<hi rend="small">おり</hi>などにて</ab>
+<ab xml:id="c018L10" type="column" n="L10">十分勞<hi rend="small">らう</hi>動<hi rend="small">どう</hi>せし者なり適<hi rend="small">たま〳〵</hi>富<hi rend="small">ふう</hi>貴<hi rend="small">き</hi>に來り<unclear>あた</unclear>りた</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01"><unclear>や</unclear>もなき君<hi rend="small">やんごとなきぎみ</hi>の小兒には今まで見られぬ事に候美<hi rend="small">び</hi></ab>
+<ab xml:id="c019R02" type="column" n="R02">服<hi rend="small">ふく</hi>を着<hi rend="small">き</hi>せ其女君<hi rend="small">をんなぎみ</hi>ハ<unclear>何</unclear><hi rend="small">なに</hi>うは知らず科<hi rend="small">やと</hi>らるゝに衣</ab>
+<ab xml:id="c019R03" type="column" n="R03">服<hi rend="small">ふく</hi>の裾<hi rend="small">すそ</hi>をづく引<hi rend="small">ひき</hi>きひろげ<unclear>冗</unclear><hi rend="small">ひろ</hi>に織<hi rend="small">おり</hi>物<hi rend="small">もの</hi>の帶<hi rend="small">おび</hi>を結<hi rend="small">むすび</hi></ab>
+<ab xml:id="c019R04" type="column" n="R04">高くて腰<hi rend="small">こし</hi>元<hi rend="small">もと</hi>はし女侍<hi rend="small">かしづき</hi>に圍<hi rend="small">かこみ</hi>繞<hi rend="small">ぜう</hi>して彼小兒を抱<hi rend="small">いだ</hi>き</ab>
+<ab xml:id="c019R05" type="column" n="R05">寸<hi rend="small">すん</hi>の間<hi rend="small">ま</hi>も下<hi rend="small">した</hi>におかずアヽといふにも乳<hi rend="small">ちゝ</hi>を含<hi rend="small">ふく</hi>めウヽ</ab>
+<ab xml:id="c019R06" type="column" n="R06">といふにも乳汁<hi rend="small">ちゝ</hi>を哺<hi rend="small">のま</hi>しめ<unclear>怒</unclear><hi rend="small">いか</hi>りにも啼<hi rend="small">なく</hi>泣<hi rend="small">なみだ</hi>を出<hi rend="small">いだ</hi>さし</ab>
+<ab xml:id="c019R07" type="column" n="R07">めざる<unclear>様</unclear>に夏<hi rend="small">なつ</hi>なれば打<hi rend="small">うち</hi>開<hi rend="small">ひら</hi>きたる廣<hi rend="small">ひろ</hi>間<hi rend="small">ま</hi>に傍<hi rend="small">ほう</hi></ab>
+<ab xml:id="c019R08" type="column" n="R08">元<hi rend="small">もと</hi><unclear>屏</unclear><hi rend="small">へい</hi>あてゝに團扇<hi rend="small">うちは</hi>を持てあふぎ冬なれば屏<hi rend="small">びやう</hi>風<hi rend="small">ぶ</hi></ab>
+<ab xml:id="c019R09" type="column" n="R09">をめぐらして隙<hi rend="small">すき</hi>間<hi rend="small">ま</hi>の風も入<hi rend="small">いら</hi>ぬやうにせり</ab>
+<ab xml:id="c019R10" type="column" n="R10">抑其小兒を抱<hi rend="small">いだ</hi>く時<unclear>其</unclear>もの手に抱く時ハ水を盛<hi rend="small">もり</hi>たる</ab>
+<ab xml:id="c019L01" type="column" n="L01">器<hi rend="small">うつは</hi>を持<hi rend="small">もち</hi>つる如くに扱<hi rend="small">あつか</hi>ひをするにて立<hi rend="small">たち</hi>居<hi rend="small">ゐ</hi>いと靜<hi rend="small">しづか</hi>なり</ab>
+<ab xml:id="c019L02" type="column" n="L02">是を見て彼邪馬臺<hi rend="small">やまたい</hi>の<unclear>山姥</unclear><hi rend="small">やまうば</hi>乳母<hi rend="small">うば</hi>先<hi rend="small">まづ</hi>肝<hi rend="small">きも</hi>を潰<hi rend="small">つぶ</hi>せり又</ab>
+<ab xml:id="c019L03" type="column" n="L03">食時<hi rend="small">しよくじ</hi>になりて己<hi rend="small">おのれ</hi>に給<hi rend="small">たべ</hi>しむるを見るれば<unclear>箸</unclear><hi rend="small">はし</hi>の如く塗<hi rend="small">ぬり</hi></ab>
+<ab xml:id="c019L04" type="column" n="L04">あれ<unclear>折</unclear><hi rend="small">おり</hi><unclear>敷</unclear><hi rend="small">しき</hi>に染付<hi rend="small">そめつけ</hi>の麗<hi rend="small">うるは</hi>しき茶碗<hi rend="small">ちやわん</hi><unclear>さらし</unclear>塗に<unclear>朱</unclear><hi rend="small">しゆ</hi>汁</ab>
+<ab xml:id="c019L05" type="column" n="L05">などやうの汁<hi rend="small">しる</hi>椀<hi rend="small">わん</hi>とする飯<hi rend="small">めし</hi>ハ猿<hi rend="small">さる</hi>の牙<hi rend="small">きば</hi>のやうなれ上</ab>
+<ab xml:id="c019L06" type="column" n="L06">白米<hi rend="small">はくまい</hi>を盛<hi rend="small">もり</hi>汁<hi rend="small">しる</hi>ハ米<hi rend="small">こめ</hi>ざけの味<hi rend="small">み</hi>噌<hi rend="small">そ</hi>の汁<hi rend="small">しる</hi>に<unclear>汐</unclear><hi rend="small">しほ</hi>魚<hi rend="small">うを</hi>の</ab>
+<ab xml:id="c019L07" type="column" n="L07">剥身<hi rend="small">きりみ</hi>に大根<hi rend="small">こん</hi>の皮<hi rend="small">かは</hi>を<unclear>きゝ</unclear>去<hi rend="small">さり</hi>て四角に切たるを入たり</ab>
+<ab xml:id="c019L08" type="column" n="L08">小皿<hi rend="small">こざら</hi>には干<hi rend="small">かん</hi>瓢<hi rend="small">ぴやう</hi>蓮<hi rend="small">れん</hi>根<hi rend="small">こん</hi>凍<hi rend="small">こほり</hi>豆<hi rend="small">とう</hi>腐<hi rend="small">ふ</hi>の煮<hi rend="small">に</hi>染<hi rend="small">しめ</hi>或<hi rend="small">あるひ</hi>ハ瓜<hi rend="small">うり</hi>のあら</ab>
+<ab xml:id="c019L09" type="column" n="L09">漬<hi rend="small">づけ</hi>もあり折<hi rend="small">をり</hi>々には平<hi rend="small">ひら</hi>皿に鰹<hi rend="small">かつを</hi>のくづし薄<hi rend="small">うす</hi>葛<hi rend="small">くず</hi>にて</ab>
+<ab xml:id="c019L10" type="column" n="L10"><unclear>塗</unclear>り或時<hi rend="small">あるとき</hi>ハ鯛<hi rend="small">たひ</hi>の一<hi rend="small">いち</hi>夜<hi rend="small">や</hi>塩<hi rend="small">しほ</hi>の切<hi rend="small">きり</hi>身<hi rend="small">み</hi>など燒<hi rend="small">やき</hi>て付るなり</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">喰<hi rend="small">くら</hi>ふ物一<hi rend="small">ひと</hi>とし初物<hi rend="small">はつもの</hi>あらぬハなかれば七十五日とて</ab>
+<ab xml:id="c020R02" type="column" n="R02">幾<hi rend="small">いく</hi>らかいのち延<hi rend="small">のび</hi>むものぞ何<hi rend="small">なに</hi>とて早く乳母<hi rend="small">うば</hi>奉公<hi rend="small">ぼうこう</hi></ab>
+<ab xml:id="c020R03" type="column" n="R03">には出ざりしと申出始<hi rend="small">はじめ</hi>の程<hi rend="small">ほど</hi>こそ思ふめれ漸々<hi rend="small">ぜん〳〵</hi>日數</ab>
+<ab xml:id="c020R04" type="column" n="R04">を經<hi rend="small">ふ</hi>るに從ひ<unclear>若君</unclear><hi rend="small">わかぎみ</hi>を抱<hi rend="small">だき</hi>かゝへすれハ水を盛<hi rend="small">もり</hi>たる</ab>
+<ab xml:id="c020R05" type="column" n="R05">器<hi rend="small">うつは</hi>を持がごとくにせざれば何につけても母君<hi rend="small">はゝぎみ</hi>の怒<hi rend="small">いかり</hi></ab>
+<ab xml:id="c020R06" type="column" n="R06">にあひ外<hi rend="small">ほか</hi>に出<hi rend="small">ゆ</hi>きすぎばいや〳〵と近所<hi rend="small">きんじよ</hi>をそこら</ab>
+<ab xml:id="c020R07" type="column" n="R07"><unclear>步</unclear>く<unclear>のみ</unclear>と労働<hi rend="small">らうどう</hi>するのと故に我身の運<hi rend="small">うん</hi>動<hi rend="small">どう</hi>すくなく</ab>
+<ab xml:id="c020R08" type="column" n="R08">なれば腹<hi rend="small">はら</hi>のへり遲<hi rend="small">おそ</hi>く且<hi rend="small">かつ</hi>人の子をあづかる身の故</ab>
+<ab xml:id="c020R09" type="column" n="R09">心勞<hi rend="small">づか</hi>ひ多くして食<hi rend="small">しよく</hi>もいつとなく進<hi rend="small">すゝ</hi>みかたくなり</ab>
+<ab xml:id="c020R10" type="column" n="R10">今ハ美食<hi rend="small">びしよく</hi>にも飽<hi rend="small">あき</hi>たりいづそ麁<hi rend="small">そ</hi>食<hi rend="small">しよく</hi>をせむと思へども</ab>
+<ab xml:id="c020L01" type="column" n="L01">其<hi rend="small">それ</hi>ハ毒<hi rend="small">どく</hi>なり是ハ乳<hi rend="small">ちゝ</hi>ごしに何<hi rend="small">なに</hi>とやらとて食<hi rend="small">しよく</hi>禁<hi rend="small">きん</hi>も</ab>
+<ab xml:id="c020L02" type="column" n="L02">嚴<hi rend="small">きび</hi>しければ最初<hi rend="small">さいしよ</hi>の喜<hi rend="small">よろこ</hi>びに引かへて<unclear>御</unclear><hi rend="small">み</hi>うきにくれ</ab>
+<ab xml:id="c020L03" type="column" n="L03">し心勞<hi rend="small">づか</hi>ひの增<hi rend="small">まさ</hi>るにつけ乳汁<hi rend="small">ちゝ</hi>も日に<unclear>へ</unclear>て少<hi rend="small">すくな</hi>く遂<hi rend="small">つひ</hi>に</ab>
+<ab xml:id="c020L04" type="column" n="L04">寝<hi rend="small">ね</hi>がち乳<hi rend="small">ぢ</hi>にも足<hi rend="small">たら</hi>ぬなどに成<hi rend="small">なり</hi>たとひ乳汁<hi rend="small">ちゝ</hi>ハ出れども</ab>
+<ab xml:id="c020L05" type="column" n="L05">乳母<hi rend="small">うば</hi>の腹<hi rend="small">ふく</hi>中<hi rend="small">ちう</hi>消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>し難<hi rend="small">がた</hi>き故自<hi rend="small">し</hi>然<hi rend="small">ぜん</hi>と痞<hi rend="small">つかへ</hi>の<unclear>疾</unclear><hi rend="small">やまひ</hi>など</ab>
+<ab xml:id="c020L06" type="column" n="L06">出<hi rend="small">で</hi>來<hi rend="small">き</hi>て動<hi rend="small">うご</hi>かねば小兒を引抱きて打臥<hi rend="small">うちふす</hi>やうに</ab>
+<ab xml:id="c020L07" type="column" n="L07">なり晝<hi rend="small">ひる</hi>より寝<hi rend="small">ね</hi>床<hi rend="small">どこ</hi>に入て適<hi rend="small">たま〳〵</hi>に小兒もよく寝<hi rend="small">ね</hi>たる程<hi rend="small">ほど</hi></ab>
+<ab xml:id="c020L08" type="column" n="L08">に快<hi rend="small">こゝろよ</hi>く寝<hi rend="small">ね</hi>むと思へば又喚<hi rend="small">よび</hi>起<hi rend="small">たゝ</hi>されて夜<hi rend="small">や</hi>食<hi rend="small">しよく</hi>を勸<hi rend="small">すゝ</hi></ab>
+<ab xml:id="c020L09" type="column" n="L09">められ<unclear>候</unclear>食事<hi rend="small">しよくじ</hi>のわさはなけれども食事を</ab>
+<ab xml:id="c020L10" type="column" n="L10">せねば乳汁<hi rend="small">ちゝ</hi>が出<hi rend="small">で</hi>ぬと強<hi rend="small">しひ</hi>て責<hi rend="small">せめ</hi>られて此<hi rend="small">この</hi>事を得<hi rend="small">え</hi>ず</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">夜<hi rend="small">や</hi>食<hi rend="small">しよく</hi>をすればやがて停<hi rend="small">てい</hi>食<hi rend="small">しよく</hi>となるか致<hi rend="small">いた</hi>すなり</ab>
+<ab xml:id="c021R02" type="column" n="R02">是も又不<hi rend="small">ふ</hi>消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>の乳汁<hi rend="small">ちゝ</hi>と來<hi rend="small">きた</hi>て小兒の腹中<hi rend="small">ふくちう</hi>ます〳〵</ab>
+<ab xml:id="c021R03" type="column" n="R03">消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>せず青<hi rend="small">せい</hi>便<hi rend="small">べん</hi>などすれやうにあれば乳<hi rend="small">ちゝ</hi>を乳母<hi rend="small">うば</hi></ab>
+<ab xml:id="c021R04" type="column" n="R04">に斷<hi rend="small">た</hi>ちて麁<hi rend="small">そ</hi>菓<hi rend="small">くわ</hi>をや喰<hi rend="small">くひ</hi>つらむ惡<hi rend="small">あし</hi>き物をや喰<hi rend="small">たべ</hi>つら</ab>
+<ab xml:id="c021R05" type="column" n="R05">む此<hi rend="small">この</hi>度<hi rend="small">たび</hi>の誓<hi rend="small">ちか</hi>りなりとて食も少<hi rend="small">すくな</hi>きのみにハ外<hi rend="small">ほか</hi></ab>
+<ab xml:id="c021R06" type="column" n="R06">にて己<hi rend="small">おの</hi>が好<hi rend="small">すき</hi>な物を喰<hi rend="small">くひ</hi>たるをとがめなどいひて</ab>
+<ab xml:id="c021R07" type="column" n="R07">其乳母を<unclear>遣</unclear><hi rend="small">や</hi>れにけり爰に大なる誤<hi rend="small">あやまり</hi>あり主<hi rend="small">しゆ</hi>僕<hi rend="small">ぼく</hi></ab>
+<ab xml:id="c021R08" type="column" n="R08">の<unclear>分</unclear>ハ麁<hi rend="small">あら</hi>き物を食する西<hi rend="small">にし</hi>にはあらず小兒の</ab>
+<ab xml:id="c021R09" type="column" n="R09">腹<hi rend="small">ふく</hi>中<hi rend="small">ちう</hi>消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>しがたきが故なり抑も此消化しがた</ab>
+<ab xml:id="c021R10" type="column" n="R10">きは誰<hi rend="small">たれ</hi>が過<hi rend="small">あやまち</hi>ぞや父<hi rend="small">ふ</hi>母<hi rend="small">ぼ</hi>溺愛<hi rend="small">できあい</hi>の心<hi rend="small">こころ</hi>の然<hi rend="small">しか</hi>らしむる</ab>
+<ab xml:id="c021L01" type="column" n="L01">なり乳<hi rend="small">う</hi>母<hi rend="small">ば</hi>を使ふには其乳母の性<hi rend="small">せい</hi>質に隨<hi rend="small">したが</hi>ひて食</ab>
+<ab xml:id="c021L02" type="column" n="L02">禁<hi rend="small">きん</hi>もさのみ嚴<hi rend="small">きび</hi>しくせず麁<hi rend="small">そ</hi>食<hi rend="small">しよく</hi>の菜<hi rend="small">さい</hi>ハ彼<hi rend="small">かれ</hi>が口に適<hi rend="small">あ</hi>ふ</ab>
+<ab xml:id="c021L03" type="column" n="L03">物を與<hi rend="small">あた</hi>へ彼<hi rend="small">かれ</hi>が心<hi rend="small">こゝろ</hi>に任<hi rend="small">まか</hi>せて何<hi rend="small">いづく</hi>へなりとも遠<hi rend="small">とほ</hi>所<hi rend="small">ところ</hi>に</ab>
+<ab xml:id="c021L04" type="column" n="L04">小兒を抱<hi rend="small">いだ</hi>かせ遣<hi rend="small">やる</hi>べし然すれば乳母も欝<hi rend="small">うつ</hi>滯<hi rend="small">たい</hi>の憂<hi rend="small">うれひ</hi></ab>
+<ab xml:id="c021L05" type="column" n="L05">なく乳汁も自<hi rend="small">し</hi>然<hi rend="small">ぜん</hi>に熟<hi rend="small">じゆく</hi>化<hi rend="small">くわ</hi>するなり小兒も又熟<hi rend="small">じゆく</hi>化<hi rend="small">くわ</hi>し</ab>
+<ab xml:id="c021L06" type="column" n="L06">たる乳汁を哺<hi rend="small">のみ</hi>東<hi rend="small">とう</hi>西<hi rend="small">ざい</hi>南<hi rend="small">なん</hi>北<hi rend="small">ぼく</hi>へ抱<hi rend="small">いだ</hi>かれ候故に是も欝<hi rend="small">うつ</hi></ab>
+<ab xml:id="c021L07" type="column" n="L07">滯<hi rend="small">たい</hi>をなさず腹<hi rend="small">ふく</hi>中<hi rend="small">ちう</hi>よく消<hi rend="small">せう</hi>化<hi rend="small">くわ</hi>して吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi>慢<hi rend="small">まん</hi>驚<hi rend="small">きやう</hi>の大</ab>
+<ab xml:id="c021L08" type="column" n="L08">患<hi rend="small">くわん</hi>をはぬかれこの子に於<hi rend="small">おい</hi>て無<hi rend="small">む</hi>病<hi rend="small">びやう</hi>にして天<hi rend="small">てん</hi>然<hi rend="small">ねん</hi>の壽<hi rend="small">じゆ</hi></ab>
+<ab xml:id="c021L09" type="column" n="L09">を保<hi rend="small">たも</hi>つことを得<hi rend="small">え</hi>て神<hi rend="small">しん</hi>明<hi rend="small">めい</hi>造化<hi rend="small">ざうくわ</hi>の御心<hi rend="small">みこゝろ</hi>に協<hi rend="small">かな</hi>ひ子孫<hi rend="small">しそん</hi></ab>
+<ab xml:id="c021L10" type="column" n="L10">繁<hi rend="small">はん</hi>昌<hi rend="small">じやう</hi>欣然<hi rend="small">きんぜん</hi>に候前<hi rend="small">ぜん</hi>文<hi rend="small">ぶん</hi>にも申候如<hi rend="small">ごと</hi>く結<hi rend="small">むす</hi>びの神の御</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">結<hi rend="small">むす</hi>びにて出生<hi rend="small">しゆつせう</hi>せし小兒に候へバ我<hi rend="small">わが</hi>産<hi rend="small">うみ</hi>たる子にても</ab>
+<ab xml:id="c022R02" type="column" n="R02">素<hi rend="small">もと</hi>神<hi rend="small">かみ</hi>の御子にて父母ハ是を預<hi rend="small">あづか</hi>りて生<hi rend="small">せい</hi>長<hi rend="small">ちやう</hi>せし</ab>
+<ab xml:id="c022R03" type="column" n="R03">むる役<hi rend="small">やく</hi>目<hi rend="small">め</hi>に候然れバ生<hi rend="small">せい</hi>長<hi rend="small">ちやう</hi>の道<hi rend="small">みち</hi>を失ひて早<hi rend="small">さう</hi><unclear>世</unclear><hi rend="small">せ</hi>せ</ab>
+<ab xml:id="c022R04" type="column" n="R04">しむれバ神<hi rend="small">しん</hi>明<hi rend="small">めい</hi>の御<hi rend="small">み</hi>意<hi rend="small">こゝろ</hi>にたがひ冥<hi rend="small">めう</hi>罰<hi rend="small">ばち</hi>を蒙<hi rend="small">かうむ</hi>り候<unclear>間</unclear></ab>
+<ab xml:id="c022R05" type="column" n="R05">人の父<hi rend="small">ふ</hi>母<hi rend="small">ぼ</hi>たる者ハ此道を考<hi rend="small">かんが</hi>へハずべからず候間</ab>
+<ab xml:id="c022R06" type="column" n="R06">此生<hi rend="small">せい</hi>長<hi rend="small">ちやう</hi>の道<hi rend="small">だう</hi>理<hi rend="small">り</hi>を能く御<unclear>察</unclear><hi rend="small">さつ</hi>し可被下候<unclear>右</unclear>の</ab>
+<ab xml:id="c022R07" type="column" n="R07">是<hi rend="small">これ</hi>程<hi rend="small">ほど</hi>のことは誰<hi rend="small">たれ</hi>もよく知<hi rend="small">しり</hi>たる事なりと申人も</ab>
+<ab xml:id="c022R08" type="column" n="R08">多く可有候へども實に是を知<hi rend="small">しり</hi>得<hi rend="small">え</hi>て行<hi rend="small">おこな</hi>ふ人少<hi rend="small">すくな</hi>く候故</ab>
+<ab xml:id="c022R09" type="column" n="R09">度<hi rend="small">やゝ</hi>々<hi rend="small">もすれば</hi>吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi>慢<hi rend="small">まん</hi>驚<hi rend="small">きやう</hi>の大患<hi rend="small">くわん</hi>を引出し父母斷<hi rend="small">だん</hi>腸<hi rend="small">ちやう</hi>の憂<hi rend="small">うれへ</hi></ab>
+<ab xml:id="c022R10" type="column" n="R10">をなし終<hi rend="small">つひ</hi>に悲<hi rend="small">ひ</hi>歎<hi rend="small">たん</hi>の涙<hi rend="small">なみだ</hi>に咽<hi rend="small">むせ</hi>ぶに至<hi rend="small">いた</hi>り候<unclear>事</unclear><hi rend="small">こと</hi>多から<unclear>ん</unclear>此</ab>
+<ab xml:id="c022L01" type="column" n="L01">覆<hi rend="small">ふく</hi>轍<hi rend="small">てつ</hi>に懲<hi rend="small">こ</hi>りて後<hi rend="small">こう</hi>車<hi rend="small">しや</hi>の戒<hi rend="small">いましめ</hi>となし候へバ次<hi rend="small">つぎ</hi>の小兒は</ab>
+<ab xml:id="c022L02" type="column" n="L02">何とぞ壮健<hi rend="small">すこやか</hi>に育<hi rend="small">そだて</hi>可申べき筈に候へども父<hi rend="small">ふ</hi>母<hi rend="small">ぼ</hi>恩<hi rend="small">おん</hi>愛<hi rend="small">あい</hi>の</ab>
+<ab xml:id="c022L03" type="column" n="L03">情<hi rend="small">じやう</hi>ハ甚<hi rend="small">はなはだ</hi>愚<hi rend="small">ぐ</hi>癡<hi rend="small">ち</hi>なるものにて是は死<hi rend="small">しに</hi>殘<hi rend="small">のこり</hi>の兒<hi rend="small">こ</hi>なり又何<hi rend="small">なん</hi></ab>
+<ab xml:id="c022L04" type="column" n="L04">時<hi rend="small">どき</hi>病<hi rend="small">やまひ</hi>の起<hi rend="small">おこ</hi>らんも計<hi rend="small">はか</hi>り難<hi rend="small">がた</hi>し我が自<hi rend="small">じ</hi>分<hi rend="small">ぶん</hi>丈<hi rend="small">だ</hi>の理を<unclear>立</unclear>てて能</ab>
+<ab xml:id="c022L05" type="column" n="L05">療<hi rend="small">よく</hi>くの<unclear>愛</unclear><hi rend="small">あい</hi><unclear>養</unclear><hi rend="small">やう</hi>に十<hi rend="small">じう</hi>倍<hi rend="small">ばい</hi>して又夭<hi rend="small">えう</hi>亡<hi rend="small">まう</hi>をなし<unclear>凡</unclear><unclear>數</unclear>の</ab>
+<ab xml:id="c022L06" type="column" n="L06">ごとくにして遂<hi rend="small">つひ</hi>に家筋ハ末ハ子孫<hi rend="small">しそん</hi>斷<hi rend="small">だん</hi>絶<hi rend="small">ぜつ</hi>に及<hi rend="small">およ</hi>ぶもの</ab>
+<ab xml:id="c022L07" type="column" n="L07">も可有之實に痛<hi rend="small">つう</hi>歎<hi rend="small">たん</hi>の至<hi rend="small">し</hi>極<hi rend="small">ごく</hi>に候是故<hi rend="small">このゆへ</hi>に拙老ハ</ab>
+<ab xml:id="c022L08" type="column" n="L08">小兒ある人ごとにせつ〳〵と申諭<hi rend="small">さと</hi>し候用ふると用ひ</ab>
+<ab xml:id="c022L09" type="column" n="L09">ざるとは彼<hi rend="small">かれ</hi>にあり我ハ<unclear>慈</unclear>心<hi rend="small">まごころ</hi>の及ぶ丈に盡<hi rend="small">じん</hi>實<hi rend="small">じつ</hi>を</ab>
+<ab xml:id="c022L10" type="column" n="L10">盡<hi rend="small">つく</hi>し候が我<hi rend="small">わが</hi>道<hi rend="small">みち</hi>の本<hi rend="small">ほん</hi>意<hi rend="small">い</hi>に候</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">一　右の意<hi rend="small">い</hi>味<hi rend="small">み</hi>よく〳〵會<hi rend="small">ゑ</hi>得<hi rend="small">とく</hi>して小兒の生<hi rend="small">やう</hi>育<hi rend="small">いく</hi>被候ハゞ</ab>
+<ab xml:id="c023R02" type="column" n="R02">大抵<hi rend="small">てい</hi>吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi><unclear>痢</unclear><hi rend="small">り</hi>疾<hi rend="small">しつ</hi>等<hi rend="small">とう</hi>の大患<hi rend="small">くわん</hi>をば免<hi rend="small">まぬか</hi>れ申すべく候</ab>
+<ab xml:id="c023R03" type="column" n="R03">萬一不<hi rend="small">ふ</hi>幸<hi rend="small">かう</hi>にして吐<hi rend="small">と</hi>乳<hi rend="small">にう</hi>の小兒有之候ハゞはやく</ab>
+<ab xml:id="c023R04" type="column" n="R04">章<hi rend="small">しやう</hi>門<hi rend="small">もん</hi>の灸<hi rend="small">きう</hi>治<hi rend="small">ぢ</hi>をさせ其上にて隨<hi rend="small">ずゐ</hi>症<hi rend="small">しやう</hi>の藥<hi rend="small">やく</hi>方<hi rend="small">はう</hi>與<hi rend="small">あた</hi>へ</ab>
+<ab xml:id="c023R05" type="column" n="R05">られべく候兩三人自<hi rend="small">みづから</hi>子乳<hi rend="small">にう</hi>養<hi rend="small">やう</hi>の家に候ハゞ急<hi rend="small">きう</hi>に</ab>
+<ab xml:id="c023R06" type="column" n="R06">乳<hi rend="small">う</hi>母<hi rend="small">ば</hi>を傭<hi rend="small">やと</hi>ひ候ことを御勸<hi rend="small">すゝ</hi>め可申べく候凡<hi rend="small">おほよそ</hi>傷<hi rend="small">しやう</hi>寒<hi rend="small">かん</hi></ab>
+<ab xml:id="c023R07" type="column" n="R07">痢<hi rend="small">り</hi>疾<hi rend="small">しつ</hi>疱<hi rend="small">はう</hi>瘡<hi rend="small">さう</hi>等<hi rend="small">とう</hi>の外<hi rend="small">ほか</hi>より犯<hi rend="small">をか</hi>し來り候病ハ輕<hi rend="small">きやう</hi>重<hi rend="small">ぢう</hi></ab>
+<ab xml:id="c023R08" type="column" n="R08">の幸<hi rend="small">うん</hi>と不<hi rend="small">ふ</hi>幸<hi rend="small">かう</hi>とこそ候へども内<hi rend="small">ない</hi>傷<hi rend="small">しやう</hi>の病<hi rend="small">やまひ</hi>ハ皆平<hi rend="small">へい</hi></ab>
+<ab xml:id="c023R09" type="column" n="R09">常<hi rend="small">ぜう</hi>の育<hi rend="small">そだて</hi>のかたより候ものなり急<hi rend="small">きふ</hi>驚<hi rend="small">きやう</hi>ハ外<hi rend="small">ぐわい</hi>來<hi rend="small">らい</hi>の</ab>
+<ab xml:id="c023R10" type="column" n="R10">病<hi rend="small">やまひ</hi>の如<hi rend="small">ごと</hi>くに候へどもあれらは停<hi rend="small">てい</hi>食<hi rend="small">しよく</hi>あるに因<hi rend="small">よつ</hi>て發<hi rend="small">ほつ</hi>し</ab>
+<ab xml:id="c023L01" type="column" n="L01">候ものにて是も内<hi rend="small">ない</hi>傷<hi rend="small">しやう</hi>に係<hi rend="small">よ</hi>り申候慢<hi rend="small">まん</hi>驚<hi rend="small">きやう</hi>ハ吐<hi rend="small">と</hi>瀉<hi rend="small">しや</hi>に</ab>
+<ab xml:id="c023L02" type="column" n="L02">或ハ食<hi rend="small">しよく</hi>傷<hi rend="small">しやう</hi>後<hi rend="small">ご</hi>又ハ急<hi rend="small">きふ</hi>驚<hi rend="small">きやう</hi>より變<hi rend="small">へん</hi>じ起<hi rend="small">おこ</hi>り引きつゞひて慢<hi rend="small">まん</hi></ab>
+<ab xml:id="c023L03" type="column" n="L03">驚<hi rend="small">きやう</hi>と申候是等<hi rend="small">これら</hi>の類の生<hi rend="small">せい</hi>長<hi rend="small">やう</hi>の宜しきは大抵<hi rend="small">てい</hi></ab>
+<ab xml:id="c023L04" type="column" n="L04">こゝに至らずして平<hi rend="small">へい</hi>愈<hi rend="small">ゆ</hi>いたし候必ず〳〵も<unclear>能</unclear>死</ab>
+<ab xml:id="c023L05" type="column" n="L05">べき事に候申孫<hi rend="small">ひ</hi>の德<hi rend="small">とく</hi>本<hi rend="small">ほん</hi>翁<hi rend="small">をう</hi>も急<hi rend="small">きふ</hi>驚<hi rend="small">きやう</hi>ハ十<hi rend="small">じつ</hi>生<hi rend="small">しやう</hi>一<hi rend="small">いつ</hi>死<hi rend="small">し</hi></ab>
+<ab xml:id="c023L06" type="column" n="L06">慢<hi rend="small">まん</hi>驚<hi rend="small">きやう</hi>ハ十<hi rend="small">じつ</hi>死<hi rend="small">し</hi>一生<hi rend="small">いつしやう</hi>と申おかれ候又小兒に乳汁<hi rend="small">ちゝ</hi>を</ab>
+<ab xml:id="c023L07" type="column" n="L07">與<hi rend="small">あた</hi>へて直<hi rend="small">すぐ</hi>に他物<hi rend="small">たのもの</hi>を喰<hi rend="small">くは</hi>すべからず脾<hi rend="small">ひ</hi>胃<hi rend="small">ゐ</hi>怯<hi rend="small">きやく</hi>弱<hi rend="small">じやく</hi>なるに</ab>
+<ab xml:id="c023L08" type="column" n="L08">乳汁<hi rend="small">ちゝ</hi>と食<hi rend="small">しよく</hi>と一<hi rend="small">いつ</hi><unclear>齊</unclear><hi rend="small">せい</hi>に入<hi rend="small">い</hi>れバ尅<hi rend="small">こく</hi>化<hi rend="small">くわ</hi>し難<hi rend="small">がた</hi>し故に<unclear>嘔</unclear><hi rend="small">おう</hi>し</ab>
+<ab xml:id="c023L09" type="column" n="L09">吐<hi rend="small">と</hi>し或ハ腹<hi rend="small">ふく</hi>痛<hi rend="small">つう</hi>し遂に病<hi rend="small">やまひ</hi>となり慢<hi rend="small">まん</hi>驚<hi rend="small">きやう</hi>となる<unclear>其</unclear></ab>
+<ab xml:id="c023L10" type="column" n="L10">皆此所より始るなりとも申おかれ候德<hi rend="small">とく</hi>本<hi rend="small">ほん</hi>翁<hi rend="small">をう</hi>すら</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">慢<hi rend="small">まん</hi>驚<hi rend="small">きやう</hi>ハ治<hi rend="small">ぢ</hi>し兼<hi rend="small">かね</hi>られ候況<hi rend="small">いはん</hi>や<unclear>凡</unclear><hi rend="small">ぼん</hi>下<hi rend="small">げ</hi>の醫<hi rend="small">い</hi>者<hi rend="small">しや</hi>の手に</ab>
+<ab xml:id="c024R02" type="column" n="R02">あひ申すべくや縱<hi rend="small">たとひ</hi>ひ妙<hi rend="small">めう</hi>藥<hi rend="small">やく</hi>名<hi rend="small">めい</hi>醫<hi rend="small">い</hi>有之とても候其處<hi rend="small">そこ</hi>ハ</ab>
+<ab xml:id="c024R03" type="column" n="R03">救ふに來不申候名<hi rend="small">めい</hi>醫<hi rend="small">い</hi>ハ常に世中の事は無之</ab>
+<ab xml:id="c024R04" type="column" n="R04">且無<hi rend="small">む</hi>病<hi rend="small">びやう</hi>にして醫<hi rend="small">い</hi>藥<hi rend="small">やく</hi>を不用<hi rend="small">もちひず</hi>して死<hi rend="small">し</hi>生<hi rend="small">せう</hi>計<hi rend="small">ばかり</hi>が<unclear>見</unclear>大</ab>
+<ab xml:id="c024R05" type="column" n="R05">病となりて名<hi rend="small">めい</hi>醫<hi rend="small">い</hi>に遇<hi rend="small">あひ</hi>て平<hi rend="small">へい</hi>愈<hi rend="small">ゆ</hi>するとは何<hi rend="small">いづれ</hi>を勝<hi rend="small">まさ</hi></ab>
+<ab xml:id="c024R06" type="column" n="R06">と候哉無論<hi rend="small">ろん</hi>にも角<hi rend="small">かく</hi>にも能<hi rend="small">よく</hi>療<hi rend="small">れう</hi>して病の出來<hi rend="small">でき</hi>ぬ</ab>
+<ab xml:id="c024R07" type="column" n="R07">やうに生<hi rend="small">せい</hi>長<hi rend="small">やう</hi>いたさせ候がすれたる上<hi rend="small">じやう</hi>工<hi rend="small">こう</hi>は未病<hi rend="small">みびやう</hi>を</ab>
+<ab xml:id="c024R08" type="column" n="R08">治<hi rend="small">ぢ</hi>すと申すものにて候</ab>
+<ab xml:id="c024R09" type="column" n="R09">一　此頃<hi rend="small">このごろ</hi>或<hi rend="small">ある</hi>人拙老を難<hi rend="small">なん</hi>じて足下<hi rend="small">そこもと</hi>のいふやうの如<hi rend="small">ごと</hi>くに</ab>
+<ab xml:id="c024R10" type="column" n="R10">せば小兒は無<hi rend="small">む</hi>病<hi rend="small">びやう</hi>に生長<hi rend="small">せいちやう</hi>すべし然るに先年<hi rend="small">せんねん</hi>足下<hi rend="small">そこもと</hi>の</ab>
+<ab xml:id="c024L01" type="column" n="L01">小兒病<hi rend="small">り</hi>疾<hi rend="small">しつ</hi>にて早<hi rend="small">さう</hi>世<hi rend="small">せい</hi>したるはいつにと云<hi rend="small">い</hi>ふ拙老答<hi rend="small">こたへ</hi>て</ab>
+<ab xml:id="c024L02" type="column" n="L02">古<hi rend="small">こ</hi>人<hi rend="small">じん</hi>も三<hi rend="small">み</hi>たび肱<hi rend="small">ひぢ</hi>を折<hi rend="small">おり</hi>て良<hi rend="small">れう</hi>醫<hi rend="small">い</hi>となると申候かく申せバ</ab>
+<ab xml:id="c024L03" type="column" n="L03">鳴<hi rend="small">を</hi>呼<hi rend="small">こ</hi>がましく候へどもかやうの事<hi rend="small">じ</hi>故<hi rend="small">こ</hi>に遇<hi rend="small">あひ</hi>にてやう</ab>
+<ab xml:id="c024L04" type="column" n="L04">やく是<hi rend="small">これ</hi>程<hi rend="small">ほど</hi>の意<hi rend="small">い</hi>味<hi rend="small">み</hi>を悟<hi rend="small">さと</hi>り候ひしなり諺<hi rend="small">ことわざ</hi>にも我<hi rend="small">わが</hi>身<hi rend="small">み</hi></ab>
+<ab xml:id="c024L05" type="column" n="L05">を抓<hi rend="small">つねり</hi>て人の痛<hi rend="small">いた</hi>さを知<hi rend="small">しる</hi>と申すが如<hi rend="small">ごと</hi>く拙老が其昔<hi rend="small">そのむかし</hi>の</ab>
+<ab xml:id="c024L06" type="column" n="L06">悲<hi rend="small">ひ</hi>歎<hi rend="small">たん</hi>に引充<hi rend="small">あて</hi>て人の上をもさぞと<unclear>ぞ</unclear>思ひ遣<hi rend="small">やり</hi>候故</ab>
+<ab xml:id="c024L07" type="column" n="L07">かく申すことは申候へと答<hi rend="small">こた</hi>へ候へバ其人も尤<hi rend="small">もつとも</hi>と</ab>
+<ab xml:id="c024L08" type="column" n="L08">としてうなづき候ひし此時又一人かたはらより</ab>
+<ab xml:id="c024L09" type="column" n="L09">戲<hi rend="small">たはふ</hi>れて足下<hi rend="small">そこもと</hi>の説<hi rend="small">せつ</hi>ハ至<hi rend="small">し</hi>極<hi rend="small">ごく</hi>よろしけれども醫<hi rend="small">い</hi>業<hi rend="small">げう</hi></ab>
+<ab xml:id="c024L10" type="column" n="L10">の方にてハ人の病<hi rend="small">びやう</hi>患<hi rend="small">くわん</hi>あるを待<hi rend="small">まつ</hi>ものなり然るに</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">小兒悉く無病<hi rend="small">むびやう</hi>にならバ藥<hi rend="small">やく</hi>禮<hi rend="small">れい</hi>に<unclear>缺</unclear><hi rend="small">かけ</hi>を生ぜ</ab>
+<ab xml:id="c025R02" type="column" n="R02">むといへり拙老笑<hi rend="small">わら</hi>ふて上<hi rend="small">じやう</hi>工<hi rend="small">こう</hi>は未<hi rend="small">み</hi>病<hi rend="small">びやう</hi>を治<hi rend="small">ぢ</hi>すとバかり</ab>
+<ab xml:id="c025R03" type="column" n="R03">歎<hi rend="small">たん</hi>く候ひしが此人の如<hi rend="small">ごと</hi>き戲<hi rend="small">たはふ</hi>れは申すべからず尤<hi rend="small">もつとも</hi></ab>
+<ab xml:id="c025R04" type="column" n="R04">不仁<hi rend="small">ふじん</hi>の至りに候はずやかゝるやうの人を醫<hi rend="small">い</hi>者<hi rend="small">しや</hi>と</ab>
+<ab xml:id="c025R05" type="column" n="R05">なしたらばいかなる不仁をその行<hi rend="small">おこな</hi>ひ候やも<unclear>知</unclear>ずと</ab>
+<ab xml:id="c025R06" type="column" n="R06">も戲<hi rend="small">けげん</hi>言なれども思ふより出ると申す事にて候</ab>
+<ab xml:id="c025R07" type="column" n="R07">恐<hi rend="small">おそ</hi>るべきは言<hi rend="small">げん</hi>語<hi rend="small">ぎよ</hi>にて候なり駟<hi rend="small">し</hi>も舌<hi rend="small">した</hi>に及<hi rend="small">およ</hi>ばず</ab>
+<ab xml:id="c025R08" type="column" n="R08">とはかやうのことの戒<hi rend="small">いまし</hi>めにこそ候へ又古<hi rend="small">いにしへ</hi>の醫<hi rend="small">い</hi>者<hi rend="small">しや</hi></ab>
+<ab xml:id="c025R09" type="column" n="R09">ハ人の爲<hi rend="small">ため</hi>にし今の醫<hi rend="small">い</hi>者<hi rend="small">しや</hi>ハ己<hi rend="small">おのれ</hi>が爲にすと云<hi rend="small">いひ</hi>し人も</ab>
+<ab xml:id="c025R10" type="column" n="R10">有之候實に愧<hi rend="small">はづか</hi>しきことに候<unclear>前</unclear><hi rend="small">ぜん</hi><unclear>文</unclear><hi rend="small">もん</hi>にも申候</ab>
+<ab xml:id="c025L01" type="column" n="L01">如く醫<hi rend="small">い</hi>業<hi rend="small">げふ</hi>と申すものは天下の人<hi rend="small">にん</hi>民<hi rend="small">みん</hi>の病に罹<hi rend="small">かゝ</hi>りて</ab>
+<ab xml:id="c025L02" type="column" n="L02">非<hi rend="small">ひ</hi>命<hi rend="small">めい</hi>の死<hi rend="small">し</hi>をいたし候を不便<hi rend="small">ふびん</hi>におぼしめして救の</ab>
+<ab xml:id="c025L03" type="column" n="L03">方<hi rend="small">はう</hi>法を定<hi rend="small">さだ</hi>め給ふ神<hi rend="small">しん</hi>明<hi rend="small">めい</hi>恩<hi rend="small">おん</hi>澤<hi rend="small">たく</hi>の<unclear>有</unclear>なり唐土<hi rend="small">もろこし</hi>にても</ab>
+<ab xml:id="c025L04" type="column" n="L04">神<hi rend="small">しん</hi>農<hi rend="small">のう</hi>氏と申<unclear>御</unclear>聖<hi rend="small">せい</hi>天<hi rend="small">てん</hi>子<hi rend="small">し</hi>百草<hi rend="small">さう</hi>を嘗<hi rend="small">なめ</hi>て醫<hi rend="small">い</hi>法<hi rend="small">はふ</hi>を創<hi rend="small">はじ</hi></ab>
+<ab xml:id="c025L05" type="column" n="L05">められて古<hi rend="small">いにしへ</hi>ハ王<hi rend="small">わう</hi>公<hi rend="small">こう</hi>大<hi rend="small">たい</hi>人<hi rend="small">じん</hi>皆此<unclear>道</unclear><hi rend="small">みち</hi>を修<hi rend="small">つと</hi>め候への由扁内宿<hi rend="small">たけのうちすく</hi></ab>
+<ab xml:id="c025L06" type="column" n="L06">禰<hi rend="small">ね</hi>ハ棟<hi rend="small">とう</hi>梁<hi rend="small">りやう</hi>の臣<hi rend="small">しん</hi>とも申す貴人<hi rend="small">きじん</hi>なり漢<hi rend="small">かん</hi>の張<hi rend="small">ちやう</hi>仲<hi rend="small">ちう</hi>景<hi rend="small">けい</hi>と<unclear>云</unclear></ab>
+<ab xml:id="c025L07" type="column" n="L07">長沙<hi rend="small">ちやうしや</hi>の太<hi rend="small">たい</hi>守<hi rend="small">しゆ</hi>にて此道<hi rend="small">みち</hi>を後世に傳<hi rend="small">つた</hi>へられたり又細川<hi rend="small">ほそかは</hi></ab>
+<ab xml:id="c025L08" type="column" n="L08"><unclear>勝</unclear>元<hi rend="small">かつもと</hi>ハ天下の管<hi rend="small">くわん</hi>領<hi rend="small">れい</hi>たる身にて<unclear>靈</unclear><hi rend="small">れい</hi>蘭<hi rend="small">らん</hi>集<hi rend="small">しゆ</hi>と申す</ab>
+<ab xml:id="c025L09" type="column" n="L09">醫<hi rend="small">い</hi>書<hi rend="small">しよ</hi>を撰<hi rend="small">えら</hi>ばれ候皆是天下國<hi rend="small">こく</hi>家<hi rend="small">か</hi>を治<hi rend="small">をさ</hi>むる</ab>
+<ab xml:id="c025L10" type="column" n="L10">王<hi rend="small">わう</hi>公<hi rend="small">こう</hi>大人の神<hi rend="small">しん</hi>明<hi rend="small">めい</hi>造<hi rend="small">ざう</hi>化<hi rend="small">くわ</hi>の功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>け給ふ一<hi rend="small">いち</hi>助<hi rend="small">じよ</hi>の</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">道<hi rend="small">みち</hi>に候されば太<hi rend="small">たい</hi>上<hi rend="small">じやう</hi>ハ國<hi rend="small">くに</hi>を醫<hi rend="small">い</hi>し其<hi rend="small">その</hi>次<hi rend="small">つぎ</hi>は人を</ab>
+<ab xml:id="c026R02" type="column" n="R02">醫<hi rend="small">い</hi>すとも申候又は天下の良<hi rend="small">れう</hi>相<hi rend="small">しやう</hi>とならずば必<hi rend="small">かなら</hi>ず</ab>
+<ab xml:id="c026R03" type="column" n="R03">天下の良<hi rend="small">れう</hi>醫<hi rend="small">い</hi>とならむと申せし人も有之候</ab>
+<ab xml:id="c026R04" type="column" n="R04">大小のかはりは御座ども神<hi rend="small">しん</hi>明<hi rend="small">めい</hi>造<hi rend="small">ざう</hi>化<hi rend="small">くわ</hi>の功<hi rend="small">こう</hi>を助<hi rend="small">たす</hi>るハ</ab>
+<ab xml:id="c026R05" type="column" n="R05">一<hi rend="small">ひと</hi><unclear>節</unclear><hi rend="small">すぢ</hi>にて候然るに世<hi rend="small">よ</hi>移<hi rend="small">うつ</hi>り時のうつりて今は各<hi rend="small">おの〳〵</hi></ab>
+<ab xml:id="c026R06" type="column" n="R06">一<hi rend="small">いつ</hi>家<hi rend="small">か</hi>の業<hi rend="small">げふ</hi>となり宦<hi rend="small">くわん</hi>途<hi rend="small">と</hi>の醫<hi rend="small">い</hi>ハ祿<hi rend="small">ろく</hi>を世<hi rend="small">よ</hi>と<unclear>致</unclear>して</ab>
+<ab xml:id="c026R07" type="column" n="R07">いつとなく業<hi rend="small">げふ</hi>に倦<hi rend="small">むみ</hi>り民<hi rend="small">みん</hi>間<hi rend="small">かん</hi>の醫<hi rend="small">い</hi>ハ糊<hi rend="small">こ</hi>口<hi rend="small">こう</hi>に迫<hi rend="small">せま</hi>られて</ab>
+<ab xml:id="c026R08" type="column" n="R08">唯<hi rend="small">たゞ</hi>藥<hi rend="small">くすり</hi>を賣<hi rend="small">うら</hi>む事を思ふ從<hi rend="small">したがつ</hi>て多<hi rend="small">おほ</hi>く候故に右<hi rend="small">みぎ</hi>の</ab>
+<ab xml:id="c026R09" type="column" n="R09">如き戲<hi rend="small">け</hi>言<hi rend="small">げん</hi>をも承<hi rend="small">うけたまは</hi>り候實に醫<hi rend="small">い</hi>道<hi rend="small">だう</hi>の衰<hi rend="small">すい</hi>廢<hi rend="small">たい</hi>に</ab>
+<ab xml:id="c026R10" type="column" n="R10">て候恐ろしき<unclear>事</unclear>にて<unclear>有</unclear><hi rend="small">あり</hi>難き　當代<hi rend="small">とうだい</hi>の御<hi rend="small">おん</hi>めぐみ</ab>
+<ab xml:id="c026L01" type="column" n="L01">にて諸<hi rend="small">しよ</hi>道<hi rend="small">だう</hi>悉<hi rend="small">ことごと</hi>く起<hi rend="small">おこ</hi>り候につきて　本<hi rend="small">ほん</hi>邦<hi rend="small">ぽう</hi>上<hi rend="small">じやう</hi>古<hi rend="small">こ</hi>の醫<hi rend="small">い</hi></ab>
+<ab xml:id="c026L02" type="column" n="L02">書<hi rend="small">しよ</hi>追<hi rend="small">おひ</hi>〳〵顯<hi rend="small">あらは</hi>れ既<hi rend="small">すで</hi>に大<hi rend="small">だい</hi>同<hi rend="small">どう</hi>類<hi rend="small">るい</hi>聚<hi rend="small">じゆ</hi>方<hi rend="small">はう</hi>神<hi rend="small">しん</hi>遺<hi rend="small">ゐ</hi>方<hi rend="small">はう</hi>金<hi rend="small">きん</hi>蘭<hi rend="small">らん</hi>方<hi rend="small">はう</hi></ab>
+<ab xml:id="c026L03" type="column" n="L03">など申す醫<hi rend="small">い</hi>方<hi rend="small">はう</hi>書<hi rend="small">しよ</hi>ハ板<hi rend="small">はん</hi>本<hi rend="small">ほん</hi>に成<hi rend="small">なり</hi>申候申<hi rend="small">まう</hi>に神<hi rend="small">しん</hi>遺<hi rend="small">ゐ</hi></ab>
+<ab xml:id="c026L04" type="column" n="L04">方<hi rend="small">はう</hi>ハ藥<hi rend="small">やく</hi>方<hi rend="small">はう</hi>の<unclear>書</unclear>ならず人<hi rend="small">じん</hi>身<hi rend="small">しん</hi>初<hi rend="small">しよ</hi>生<hi rend="small">せい</hi>身<hi rend="small">しん</hi>體<hi rend="small">たい</hi>臟<hi rend="small">うざう</hi>腑の</ab>
+<ab xml:id="c026L05" type="column" n="L05">位置<hi rend="small">ゐち</hi>より治<hi rend="small">ち</hi>療<hi rend="small">れう</hi>の法<hi rend="small">はう</hi>に至<hi rend="small">いた</hi>れるを古<hi rend="small">こ</hi>言<hi rend="small">げん</hi>にて神<hi rend="small">かみ</hi>代<hi rend="small">よ</hi>の</ab>
+<ab xml:id="c026L06" type="column" n="L06">説<hi rend="small">せつ</hi>を傳<hi rend="small">つた</hi>へられて尤<hi rend="small">もつとも</hi>めでたき書<hi rend="small">しよ</hi>に候餘<hi rend="small">あま</hi>り尊<hi rend="small">たつと</hi>く</ab>
+<ab xml:id="c026L07" type="column" n="L07">覺<hi rend="small">おぼえ</hi>候故此<unclear>書</unclear>學<hi rend="small">まな</hi>びごゝろに注解<hi rend="small">かい</hi>いたし無<unclear>名</unclear><hi rend="small">むめい</hi>に</ab>
+<ab xml:id="c026L08" type="column" n="L08">申候脱<hi rend="small">だつ</hi>稿<hi rend="small">かう</hi>いたし候ハゞ御覽<hi rend="small">ごらん</hi>に入べく候追<hi rend="small">おひ</hi>〳〵</ab>
+<ab xml:id="c026L09" type="column" n="L09">古<hi rend="small">こ</hi>書<hi rend="small">しよ</hi>も出候はゞ中<hi rend="small">ちう</hi>絶<hi rend="small">ぜつ</hi>の醫<hi rend="small">い</hi>道<hi rend="small">だう</hi>再<hi rend="small">ふたゝ</hi>び起<hi rend="small">おこ</hi>り上<hi rend="small">じやう</hi>古<hi rend="small">こ</hi></ab>
+<ab xml:id="c026L10" type="column" n="L10">の神<hi rend="small">しん</hi>功<hi rend="small">こう</hi>實<hi rend="small">まこと</hi>にいふべく大<hi rend="small">おほ</hi>己<hi rend="small">な</hi>貴<hi rend="small">むち</hi>の神<hi rend="small">しん</hi>德<hi rend="small">とく</hi>を受<unclear>嗣</unclear><hi rend="small">うけつぐ</hi></ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">少彦名<hi rend="small">すくなひこな</hi>の神<hi rend="small">しん</hi>功<hi rend="small">こう</hi>に依<hi rend="small">よ</hi>り候事出來申すべく候</ab>
+<ab xml:id="c027R02" type="column" n="R02">然らば又神<hi rend="small">しん</hi>明<hi rend="small">めい</hi>の助<hi rend="small">たす</hi>けにて又神<hi rend="small">しん</hi>明<hi rend="small">めい</hi>の化<hi rend="small">くわ</hi>功<hi rend="small">こう</hi>を</ab>
+<ab xml:id="c027R03" type="column" n="R03">助<hi rend="small">たす</hi>け候<unclear>事</unclear>にあれかし〳〵</ab>
+<ab xml:id="c027L01" type="column" n="L01">此消息はさきに我もとへ來りて物學びたる</ab>
+<ab xml:id="c027L02" type="column" n="L02">河ごのし〳〵の<unclear>こ</unclear>とぶひおこせられ返り事にもの</ab>
+<ab xml:id="c027L03" type="column" n="L03">せしなり素より此一はしらをばことさらに物</ab>
+<ab xml:id="c027L04" type="column" n="L04">して<unclear>兒</unclear>を<unclear>守</unclear>る人々ふんせも<unclear>少</unclear>せよと思ひ</ab>
+<ab xml:id="c027L05" type="column" n="L05">つれど<unclear>物</unclear>ものしけるを此頃吾<unclear>子</unclear>より<unclear>好</unclear>友</ab>
+<ab xml:id="c027L06" type="column" n="L06">生<unclear>世</unclear>春園ぬし<unclear>訪</unclear>ひていこので是を板にゑりて</ab>
+<ab xml:id="c027L07" type="column" n="L07">世に弘め御しのばむとに覺へる人ありてこの事</ab>
+<ab xml:id="c027L08" type="column" n="L08">を<unclear>請</unclear>ぬといへるによりこの<unclear>旨</unclear>に<unclear>於</unclear>てはいやしく神<unclear>恩</unclear>の</ab>
+<ab xml:id="c027L09" type="column" n="L09">化功を萬民<unclear>仰</unclear>にことあらんせらば吾も</ab>
+<ab xml:id="c027L10" type="column" n="L10"><unclear>御</unclear>こゝろ一<unclear>助</unclear>となるべきものなりとて<unclear>急</unclear>に<unclear>勸</unclear>め</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">さるゝにいかにも<unclear>見</unclear>ぐるしくて詞の<unclear>卑</unclear>しきをば</ab>
+<ab xml:id="c028R02" type="column" n="R02">愧思へど七<unclear>度</unclear>にみやび言に書あらためな</ab>
+<ab xml:id="c028R03" type="column" n="R03">らむ<unclear>事</unclear>のはしくの<unclear>川</unclear>中にも物を<unclear>知</unclear>らぬひとも</ab>
+<ab xml:id="c028R04" type="column" n="R04">ならむと思へバもとの<unclear>侭</unclear>に押して春風消</ab>
+<ab xml:id="c028R05" type="column" n="R05">息としも名づけて彼ぬしにあたへつ</ab>
+<ab xml:id="c028R06" type="verse" n="R06">とぢ<unclear>たる</unclear>池のこゝろ氷あつごとり</ab>
+<ab xml:id="c028R07" type="verse" n="R07">吹とくものはまこと春の風</ab>
+<ab xml:id="c028R08" type="verse" n="R08">春風の吹もやまずぬあふ<unclear>理</unclear>ふづ</ab>
+<ab xml:id="c028R09" type="verse" n="R09">この<unclear>世</unclear>はさき<unclear>匂</unclear>くいづれなりけり<unclear>拜</unclear></ab>
+<ab xml:id="c028R10" type="column" n="R10">天保六年<unclear>如</unclear>月</ab>
+<ab xml:id="c028L01" type="imprint" n="L01">製本所</ab>
+<ab xml:id="c028L02" type="imprint" n="L02">大坂心齋橋通安土町角</ab>
+<ab xml:id="c028L03" type="imprint" n="L03">書林　河内屋儀<unclear>助</unclear></ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055446/canvas/28"/></div></body></text></TEI>
